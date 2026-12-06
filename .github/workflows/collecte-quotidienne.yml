@@ -1,0 +1,35 @@
+name: Collecte quotidienne Trustpilot
+
+on:
+  schedule:
+    - cron: '17 2 * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: collecte-quotidienne
+  cancel-in-progress: false
+
+jobs:
+  collecte:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        shard: [0, 1]
+    env:
+      DATABASE_URL: ${{ secrets.DATABASE_URL }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+      - name: Vérifier la configuration
+        run: |
+          test -n "$DATABASE_URL" || { echo 'Secret DATABASE_URL absent'; exit 1; }
+          command -v google-chrome || command -v chromium || { echo 'Chrome absent du runner'; exit 1; }
+      - run: pip install -r requirements.txt
+      - name: Collecter et enregistrer les nouveaux avis
+        run: python -m scripts.collecte_quotidienne_supabase --shard ${{ matrix.shard }} --shards 2

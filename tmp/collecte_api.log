@@ -1,0 +1,1657 @@
+2026-11-30 18:37:55,498 INFO blablacar.com : reprise depuis 2026-11-10
+2026-11-30 18:37:59,892 INFO ====== WebDriver manager ======
+2026-11-30 18:38:12,415 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:39:32,359 INFO blablacar.com note 1 page 1 : 0 ajouts cumules
+2026-11-30 18:39:35,368 INFO ====== WebDriver manager ======
+2026-11-30 18:39:37,209 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:40:32,783 INFO blablacar.com note 1 page 2 : 13 ajouts cumules
+2026-11-30 18:40:32,784 INFO ====== WebDriver manager ======
+2026-11-30 18:40:34,192 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:40:52,451 INFO blablacar.com note 2 page 1 : 21 ajouts cumules
+2026-11-30 18:40:52,452 INFO ====== WebDriver manager ======
+2026-11-30 18:40:53,793 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:41:10,488 INFO blablacar.com note 3 page 1 : 37 ajouts cumules
+2026-11-30 18:41:10,489 INFO ====== WebDriver manager ======
+2026-11-30 18:41:11,560 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:41:23,950 INFO blablacar.com note 4 page 1 : 57 ajouts cumules
+2026-11-30 18:41:26,952 INFO ====== WebDriver manager ======
+2026-11-30 18:41:28,016 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:41:41,823 INFO blablacar.com note 4 page 2 : 77 ajouts cumules
+2026-11-30 18:41:44,824 INFO ====== WebDriver manager ======
+2026-11-30 18:41:45,580 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:41:56,545 INFO blablacar.com note 4 page 3 : 79 ajouts cumules
+2026-11-30 18:41:56,546 INFO ====== WebDriver manager ======
+2026-11-30 18:41:57,285 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:42:06,600 INFO blablacar.com note 5 page 1 : 99 ajouts cumules
+2026-11-30 18:42:09,602 INFO ====== WebDriver manager ======
+2026-11-30 18:42:10,319 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:42:20,759 INFO blablacar.com note 5 page 2 : 119 ajouts cumules
+2026-11-30 18:42:23,761 INFO ====== WebDriver manager ======
+2026-11-30 18:42:24,470 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:42:36,122 INFO blablacar.com note 5 page 3 : 139 ajouts cumules
+2026-11-30 18:42:39,123 INFO ====== WebDriver manager ======
+2026-11-30 18:42:39,824 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:42:49,716 INFO blablacar.com note 5 page 4 : 159 ajouts cumules
+2026-11-30 18:42:52,718 INFO ====== WebDriver manager ======
+2026-11-30 18:42:53,406 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:43:04,680 INFO blablacar.com note 5 page 5 : 179 ajouts cumules
+2026-11-30 18:43:07,682 INFO ====== WebDriver manager ======
+2026-11-30 18:43:08,399 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:43:19,079 INFO blablacar.com note 5 page 6 : 199 ajouts cumules
+2026-11-30 18:43:22,080 INFO ====== WebDriver manager ======
+2026-11-30 18:43:22,761 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:43:33,138 INFO blablacar.com note 5 page 7 : 219 ajouts cumules
+2026-11-30 18:43:36,139 INFO ====== WebDriver manager ======
+2026-11-30 18:43:36,842 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:43:47,594 INFO blablacar.com note 5 page 8 : 239 ajouts cumules
+2026-11-30 18:43:50,596 INFO ====== WebDriver manager ======
+2026-11-30 18:43:51,286 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:44:03,004 INFO blablacar.com note 5 page 9 : 259 ajouts cumules
+2026-11-30 18:44:06,006 INFO ====== WebDriver manager ======
+2026-11-30 18:44:06,670 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:44:16,279 INFO blablacar.com note 5 page 10 : 274 ajouts cumules
+2026-11-30 18:44:16,413 INFO blablacar.com termine : 17 pages, 274 nouveaux avis
+2026-11-30 18:44:16,537 INFO boulanger.com : reprise depuis 2026-11-08
+2026-11-30 18:44:16,538 INFO ====== WebDriver manager ======
+2026-11-30 18:44:17,232 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:44:26,816 INFO boulanger.com note 1 page 1 : 20 ajouts cumules
+2026-11-30 18:44:29,817 INFO ====== WebDriver manager ======
+2026-11-30 18:44:30,478 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:44:40,633 INFO boulanger.com note 1 page 2 : 40 ajouts cumules
+2026-11-30 18:44:43,634 INFO ====== WebDriver manager ======
+2026-11-30 18:44:44,516 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:44:55,304 INFO boulanger.com note 1 page 3 : 60 ajouts cumules
+2026-11-30 18:44:58,305 INFO ====== WebDriver manager ======
+2026-11-30 18:44:58,989 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:45:11,042 INFO boulanger.com note 1 page 4 : 80 ajouts cumules
+2026-11-30 18:45:14,044 INFO ====== WebDriver manager ======
+2026-11-30 18:45:14,746 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:45:26,277 INFO boulanger.com note 1 page 5 : 100 ajouts cumules
+2026-11-30 18:45:29,280 INFO ====== WebDriver manager ======
+2026-11-30 18:45:30,313 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:45:41,021 INFO boulanger.com note 1 page 6 : 117 ajouts cumules
+2026-11-30 18:45:44,026 INFO ====== WebDriver manager ======
+2026-11-30 18:45:44,735 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:45:55,157 INFO boulanger.com note 1 page 7 : 117 ajouts cumules
+2026-11-30 18:45:55,158 INFO ====== WebDriver manager ======
+2026-11-30 18:45:55,838 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:46:07,530 INFO boulanger.com note 2 page 1 : 130 ajouts cumules
+2026-11-30 18:46:07,531 INFO ====== WebDriver manager ======
+2026-11-30 18:46:08,203 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:46:18,473 INFO boulanger.com note 3 page 1 : 134 ajouts cumules
+2026-11-30 18:46:18,474 INFO ====== WebDriver manager ======
+2026-11-30 18:46:19,162 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:46:30,865 INFO boulanger.com note 4 page 1 : 147 ajouts cumules
+2026-11-30 18:46:30,866 INFO ====== WebDriver manager ======
+2026-11-30 18:46:31,528 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:46:40,797 INFO boulanger.com note 5 page 1 : 167 ajouts cumules
+2026-11-30 18:46:43,798 INFO ====== WebDriver manager ======
+2026-11-30 18:46:44,461 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:46:55,571 INFO boulanger.com note 5 page 2 : 187 ajouts cumules
+2026-11-30 18:46:58,574 INFO ====== WebDriver manager ======
+2026-11-30 18:46:59,264 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:47:09,700 INFO boulanger.com note 5 page 3 : 207 ajouts cumules
+2026-11-30 18:47:12,704 INFO ====== WebDriver manager ======
+2026-11-30 18:47:13,378 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:47:25,196 INFO boulanger.com note 5 page 4 : 227 ajouts cumules
+2026-11-30 18:47:28,197 INFO ====== WebDriver manager ======
+2026-11-30 18:47:28,877 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:47:39,839 INFO boulanger.com note 5 page 5 : 247 ajouts cumules
+2026-11-30 18:47:42,840 INFO ====== WebDriver manager ======
+2026-11-30 18:47:43,795 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:47:55,054 INFO boulanger.com note 5 page 6 : 267 ajouts cumules
+2026-11-30 18:47:58,056 INFO ====== WebDriver manager ======
+2026-11-30 18:47:58,773 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:48:09,528 INFO boulanger.com note 5 page 7 : 287 ajouts cumules
+2026-11-30 18:48:12,530 INFO ====== WebDriver manager ======
+2026-11-30 18:48:13,320 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:48:26,751 INFO boulanger.com note 5 page 8 : 307 ajouts cumules
+2026-11-30 18:48:29,752 INFO ====== WebDriver manager ======
+2026-11-30 18:48:30,440 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:48:43,352 INFO boulanger.com note 5 page 9 : 327 ajouts cumules
+2026-11-30 18:48:46,353 INFO ====== WebDriver manager ======
+2026-11-30 18:48:47,272 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:48:58,076 INFO boulanger.com note 5 page 10 : 347 ajouts cumules
+2026-11-30 18:49:01,078 INFO ====== WebDriver manager ======
+2026-11-30 18:49:01,843 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:49:12,250 ERROR boulanger.com incomplet ; date de collecte inchangee
+Traceback (most recent call last):
+  File "C:\Users\wsham\Documents\FirmFactor\tmp\collecte_incrementale_api.py", line 60, in main
+    if datetime.now(timezone.utc).date() != today:
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wsham\Documents\FirmFactor\scripts\scrape_trustpilot_massif.py", line 337, in fetch_html
+    raise ValueError(f"Redirection inattendue : {driver.current_url}")
+ValueError: Redirection inattendue : https://fr.trustpilot.com/users/connect?redirect=%2Freview%2Fboulanger.com%3Fdate%3Dlast6months%26page%3D11%26sort%3Drecency%26stars%3D5
+2026-11-30 18:49:12,412 INFO colisprive.fr : reprise depuis 2026-11-08
+2026-11-30 18:49:12,413 INFO ====== WebDriver manager ======
+2026-11-30 18:49:13,110 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:49:26,558 INFO colisprive.fr note 1 page 1 : 20 ajouts cumules
+2026-11-30 18:49:29,559 INFO ====== WebDriver manager ======
+2026-11-30 18:49:32,823 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:49:44,222 INFO colisprive.fr note 1 page 2 : 40 ajouts cumules
+2026-11-30 18:49:47,240 INFO ====== WebDriver manager ======
+2026-11-30 18:49:50,445 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:50:05,074 INFO colisprive.fr note 1 page 3 : 60 ajouts cumules
+2026-11-30 18:50:08,075 INFO ====== WebDriver manager ======
+2026-11-30 18:50:09,167 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:50:21,201 INFO colisprive.fr note 1 page 4 : 80 ajouts cumules
+2026-11-30 18:50:24,203 INFO ====== WebDriver manager ======
+2026-11-30 18:50:25,704 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:50:39,961 INFO colisprive.fr note 1 page 5 : 100 ajouts cumules
+2026-11-30 18:50:42,962 INFO ====== WebDriver manager ======
+2026-11-30 18:50:44,424 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:50:55,151 INFO colisprive.fr note 1 page 6 : 120 ajouts cumules
+2026-11-30 18:50:58,153 INFO ====== WebDriver manager ======
+2026-11-30 18:50:59,662 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:51:11,522 INFO colisprive.fr note 1 page 7 : 140 ajouts cumules
+2026-11-30 18:51:14,524 INFO ====== WebDriver manager ======
+2026-11-30 18:51:15,805 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:51:26,739 INFO colisprive.fr note 1 page 8 : 160 ajouts cumules
+2026-11-30 18:51:29,741 INFO ====== WebDriver manager ======
+2026-11-30 18:51:30,849 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:51:40,863 INFO colisprive.fr note 1 page 9 : 180 ajouts cumules
+2026-11-30 18:51:43,864 INFO ====== WebDriver manager ======
+2026-11-30 18:51:44,990 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:51:55,419 INFO colisprive.fr note 1 page 10 : 200 ajouts cumules
+2026-11-30 18:51:58,421 INFO ====== WebDriver manager ======
+2026-11-30 18:51:59,491 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:52:11,715 ERROR colisprive.fr incomplet ; date de collecte inchangee
+Traceback (most recent call last):
+  File "C:\Users\wsham\Documents\FirmFactor\tmp\collecte_incrementale_api.py", line 60, in main
+    if datetime.now(timezone.utc).date() != today:
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wsham\Documents\FirmFactor\scripts\scrape_trustpilot_massif.py", line 337, in fetch_html
+    raise ValueError(f"Redirection inattendue : {driver.current_url}")
+ValueError: Redirection inattendue : https://fr.trustpilot.com/users/connect?redirect=%2Freview%2Fcolispriv%25C3%25A9.fr%3Fdate%3Dlast6months%26page%3D11%26sort%3Drecency%26stars%3D1
+2026-11-30 18:52:11,907 INFO dpd.fr : reprise depuis 2026-11-08
+2026-11-30 18:52:11,908 INFO ====== WebDriver manager ======
+2026-11-30 18:52:13,506 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:52:25,204 INFO dpd.fr note 1 page 1 : 20 ajouts cumules
+2026-11-30 18:52:28,206 INFO ====== WebDriver manager ======
+2026-11-30 18:52:30,170 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:52:40,905 INFO dpd.fr note 1 page 2 : 40 ajouts cumules
+2026-11-30 18:52:43,907 INFO ====== WebDriver manager ======
+2026-11-30 18:52:44,919 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:53:12,591 INFO dpd.fr note 1 page 3 : 60 ajouts cumules
+2026-11-30 18:53:15,593 INFO ====== WebDriver manager ======
+2026-11-30 18:53:18,229 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:53:30,877 INFO dpd.fr note 1 page 4 : 80 ajouts cumules
+2026-11-30 18:53:33,930 INFO ====== WebDriver manager ======
+2026-11-30 18:53:36,328 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:53:50,001 INFO dpd.fr note 1 page 5 : 100 ajouts cumules
+2026-11-30 18:53:53,003 INFO ====== WebDriver manager ======
+2026-11-30 18:53:54,819 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:54:07,807 INFO dpd.fr note 1 page 6 : 120 ajouts cumules
+2026-11-30 18:54:10,810 INFO ====== WebDriver manager ======
+2026-11-30 18:54:13,475 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:54:28,604 INFO dpd.fr note 1 page 7 : 140 ajouts cumules
+2026-11-30 18:54:31,606 INFO ====== WebDriver manager ======
+2026-11-30 18:54:33,108 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:54:44,821 INFO dpd.fr note 1 page 8 : 160 ajouts cumules
+2026-11-30 18:54:47,823 INFO ====== WebDriver manager ======
+2026-11-30 18:54:50,763 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:55:03,219 INFO dpd.fr note 1 page 9 : 180 ajouts cumules
+2026-11-30 18:55:06,227 INFO ====== WebDriver manager ======
+2026-11-30 18:55:08,679 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:55:21,474 INFO dpd.fr note 1 page 10 : 200 ajouts cumules
+2026-11-30 18:55:24,475 INFO ====== WebDriver manager ======
+2026-11-30 18:55:25,309 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:55:57,848 ERROR dpd.fr incomplet ; date de collecte inchangee
+Traceback (most recent call last):
+  File "C:\Users\wsham\Documents\FirmFactor\tmp\collecte_incrementale_api.py", line 60, in main
+    if datetime.now(timezone.utc).date() != today:
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wsham\Documents\FirmFactor\scripts\scrape_trustpilot_massif.py", line 337, in fetch_html
+    raise ValueError(f"Redirection inattendue : {driver.current_url}")
+ValueError: Redirection inattendue : https://fr.trustpilot.com/users/connect?redirect=%2Freview%2Fdpd.fr%3Fdate%3Dlast6months%26page%3D11%26sort%3Drecency%26stars%3D1
+2026-11-30 18:55:58,071 INFO fr.shopping.rakuten.com : reprise depuis 2026-11-08
+2026-11-30 18:55:58,073 INFO ====== WebDriver manager ======
+2026-11-30 18:56:00,234 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:56:12,821 INFO fr.shopping.rakuten.com note 1 page 1 : 8 ajouts cumules
+2026-11-30 18:56:12,822 INFO ====== WebDriver manager ======
+2026-11-30 18:56:14,106 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:56:25,664 INFO fr.shopping.rakuten.com note 2 page 1 : 8 ajouts cumules
+2026-11-30 18:56:25,666 INFO ====== WebDriver manager ======
+2026-11-30 18:56:26,906 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:56:38,673 INFO fr.shopping.rakuten.com note 3 page 1 : 10 ajouts cumules
+2026-11-30 18:56:38,674 INFO ====== WebDriver manager ======
+2026-11-30 18:56:40,256 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:56:52,354 INFO fr.shopping.rakuten.com note 4 page 1 : 14 ajouts cumules
+2026-11-30 18:56:52,355 INFO ====== WebDriver manager ======
+2026-11-30 18:56:53,454 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:57:04,947 INFO fr.shopping.rakuten.com note 5 page 1 : 27 ajouts cumules
+2026-11-30 18:57:05,074 INFO fr.shopping.rakuten.com termine : 5 pages, 27 nouveaux avis
+2026-11-30 18:57:05,217 INFO www.backmarket.fr : reprise depuis 2026-11-08
+2026-11-30 18:57:05,218 INFO ====== WebDriver manager ======
+2026-11-30 18:57:06,299 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:57:17,511 INFO www.backmarket.fr note 1 page 1 : 20 ajouts cumules
+2026-11-30 18:57:20,514 INFO ====== WebDriver manager ======
+2026-11-30 18:57:21,561 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:57:33,010 INFO www.backmarket.fr note 1 page 2 : 40 ajouts cumules
+2026-11-30 18:57:36,013 INFO ====== WebDriver manager ======
+2026-11-30 18:57:37,178 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:57:51,111 INFO www.backmarket.fr note 1 page 3 : 60 ajouts cumules
+2026-11-30 18:57:54,114 INFO ====== WebDriver manager ======
+2026-11-30 18:57:55,191 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:58:07,485 INFO www.backmarket.fr note 1 page 4 : 80 ajouts cumules
+2026-11-30 18:58:10,486 INFO ====== WebDriver manager ======
+2026-11-30 18:58:11,626 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:58:22,595 INFO www.backmarket.fr note 1 page 5 : 100 ajouts cumules
+2026-11-30 18:58:25,596 INFO ====== WebDriver manager ======
+2026-11-30 18:58:26,995 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:58:38,244 INFO www.backmarket.fr note 1 page 6 : 120 ajouts cumules
+2026-11-30 18:58:41,245 INFO ====== WebDriver manager ======
+2026-11-30 18:58:42,256 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:58:54,893 INFO www.backmarket.fr note 1 page 7 : 140 ajouts cumules
+2026-11-30 18:58:57,894 INFO ====== WebDriver manager ======
+2026-11-30 18:58:59,085 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:59:11,156 INFO www.backmarket.fr note 1 page 8 : 156 ajouts cumules
+2026-11-30 18:59:14,157 INFO ====== WebDriver manager ======
+2026-11-30 18:59:15,414 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:59:26,186 INFO www.backmarket.fr note 1 page 9 : 156 ajouts cumules
+2026-11-30 18:59:26,187 INFO ====== WebDriver manager ======
+2026-11-30 18:59:27,227 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:59:40,113 INFO www.backmarket.fr note 2 page 1 : 176 ajouts cumules
+2026-11-30 18:59:43,115 INFO ====== WebDriver manager ======
+2026-11-30 18:59:44,282 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 18:59:54,790 INFO www.backmarket.fr note 2 page 2 : 191 ajouts cumules
+2026-11-30 18:59:54,791 INFO ====== WebDriver manager ======
+2026-11-30 18:59:55,845 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:00:08,257 INFO www.backmarket.fr note 3 page 1 : 211 ajouts cumules
+2026-11-30 19:00:11,259 INFO ====== WebDriver manager ======
+2026-11-30 19:00:12,324 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:00:25,016 INFO www.backmarket.fr note 3 page 2 : 231 ajouts cumules
+2026-11-30 19:00:28,017 INFO ====== WebDriver manager ======
+2026-11-30 19:00:29,200 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:00:40,481 INFO www.backmarket.fr note 3 page 3 : 248 ajouts cumules
+2026-11-30 19:00:43,483 INFO ====== WebDriver manager ======
+2026-11-30 19:00:44,596 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:00:56,387 INFO www.backmarket.fr note 3 page 4 : 248 ajouts cumules
+2026-11-30 19:00:56,388 INFO ====== WebDriver manager ======
+2026-11-30 19:00:57,500 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:01:10,303 INFO www.backmarket.fr note 4 page 1 : 268 ajouts cumules
+2026-11-30 19:01:13,304 INFO ====== WebDriver manager ======
+2026-11-30 19:01:14,342 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:01:26,201 INFO www.backmarket.fr note 4 page 2 : 288 ajouts cumules
+2026-11-30 19:01:29,203 INFO ====== WebDriver manager ======
+2026-11-30 19:01:30,389 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:01:41,466 INFO www.backmarket.fr note 4 page 3 : 308 ajouts cumules
+2026-11-30 19:01:44,471 INFO ====== WebDriver manager ======
+2026-11-30 19:01:45,521 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:01:57,462 INFO www.backmarket.fr note 4 page 4 : 328 ajouts cumules
+2026-11-30 19:02:00,463 INFO ====== WebDriver manager ======
+2026-11-30 19:02:01,844 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:02:12,042 INFO www.backmarket.fr note 4 page 5 : 348 ajouts cumules
+2026-11-30 19:02:15,043 INFO ====== WebDriver manager ======
+2026-11-30 19:02:16,080 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:02:27,850 INFO www.backmarket.fr note 4 page 6 : 368 ajouts cumules
+2026-11-30 19:02:30,854 INFO ====== WebDriver manager ======
+2026-11-30 19:02:32,563 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:02:44,083 INFO www.backmarket.fr note 4 page 7 : 388 ajouts cumules
+2026-11-30 19:02:47,084 INFO ====== WebDriver manager ======
+2026-11-30 19:02:48,082 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:02:59,676 INFO www.backmarket.fr note 4 page 8 : 408 ajouts cumules
+2026-11-30 19:03:02,677 INFO ====== WebDriver manager ======
+2026-11-30 19:03:03,929 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:03:14,879 INFO www.backmarket.fr note 4 page 9 : 413 ajouts cumules
+2026-11-30 19:03:14,880 INFO ====== WebDriver manager ======
+2026-11-30 19:03:16,093 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:03:27,474 INFO www.backmarket.fr note 5 page 1 : 433 ajouts cumules
+2026-11-30 19:03:30,475 INFO ====== WebDriver manager ======
+2026-11-30 19:03:31,562 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:03:42,051 INFO www.backmarket.fr note 5 page 2 : 453 ajouts cumules
+2026-11-30 19:03:45,052 INFO ====== WebDriver manager ======
+2026-11-30 19:03:46,321 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:03:57,168 INFO www.backmarket.fr note 5 page 3 : 473 ajouts cumules
+2026-11-30 19:04:00,169 INFO ====== WebDriver manager ======
+2026-11-30 19:04:01,300 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:04:12,383 INFO www.backmarket.fr note 5 page 4 : 493 ajouts cumules
+2026-11-30 19:04:15,385 INFO ====== WebDriver manager ======
+2026-11-30 19:04:16,435 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:04:26,794 INFO www.backmarket.fr note 5 page 5 : 513 ajouts cumules
+2026-11-30 19:04:29,795 INFO ====== WebDriver manager ======
+2026-11-30 19:04:32,325 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:04:43,972 INFO www.backmarket.fr note 5 page 6 : 533 ajouts cumules
+2026-11-30 19:04:46,974 INFO ====== WebDriver manager ======
+2026-11-30 19:04:48,093 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:04:59,086 INFO www.backmarket.fr note 5 page 7 : 553 ajouts cumules
+2026-11-30 19:05:02,088 INFO ====== WebDriver manager ======
+2026-11-30 19:05:03,089 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:05:14,299 INFO www.backmarket.fr note 5 page 8 : 573 ajouts cumules
+2026-11-30 19:05:17,300 INFO ====== WebDriver manager ======
+2026-11-30 19:05:18,269 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:05:32,090 INFO www.backmarket.fr note 5 page 9 : 593 ajouts cumules
+2026-11-30 19:05:35,093 INFO ====== WebDriver manager ======
+2026-11-30 19:05:36,180 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:05:48,000 INFO www.backmarket.fr note 5 page 10 : 613 ajouts cumules
+2026-11-30 19:05:51,004 INFO ====== WebDriver manager ======
+2026-11-30 19:05:52,171 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:06:04,537 ERROR www.backmarket.fr incomplet ; date de collecte inchangee
+Traceback (most recent call last):
+  File "C:\Users\wsham\Documents\FirmFactor\tmp\collecte_incrementale_api.py", line 60, in main
+    if datetime.now(timezone.utc).date() != today:
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wsham\Documents\FirmFactor\scripts\scrape_trustpilot_massif.py", line 337, in fetch_html
+    raise ValueError(f"Redirection inattendue : {driver.current_url}")
+ValueError: Redirection inattendue : https://fr.trustpilot.com/users/connect?redirect=%2Freview%2Fwww.backmarket.fr%3Fdate%3Dlast6months%26page%3D11%26sort%3Drecency%26stars%3D5
+2026-11-30 19:06:04,709 INFO www.cdiscount.com : reprise depuis 2026-11-08
+2026-11-30 19:06:04,713 INFO ====== WebDriver manager ======
+2026-11-30 19:06:06,314 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:06:18,224 INFO www.cdiscount.com note 1 page 1 : 20 ajouts cumules
+2026-11-30 19:06:21,227 INFO ====== WebDriver manager ======
+2026-11-30 19:06:22,537 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:06:34,779 INFO www.cdiscount.com note 1 page 2 : 40 ajouts cumules
+2026-11-30 19:06:37,781 INFO ====== WebDriver manager ======
+2026-11-30 19:06:38,933 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:06:51,394 INFO www.cdiscount.com note 1 page 3 : 60 ajouts cumules
+2026-11-30 19:06:54,397 INFO ====== WebDriver manager ======
+2026-11-30 19:06:55,446 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:07:07,418 INFO www.cdiscount.com note 1 page 4 : 80 ajouts cumules
+2026-11-30 19:07:10,420 INFO ====== WebDriver manager ======
+2026-11-30 19:07:11,917 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:07:25,285 INFO www.cdiscount.com note 1 page 5 : 100 ajouts cumules
+2026-11-30 19:07:28,287 INFO ====== WebDriver manager ======
+2026-11-30 19:07:29,461 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:07:40,835 INFO www.cdiscount.com note 1 page 6 : 120 ajouts cumules
+2026-11-30 19:07:43,837 INFO ====== WebDriver manager ======
+2026-11-30 19:07:44,951 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:07:58,202 INFO www.cdiscount.com note 1 page 7 : 140 ajouts cumules
+2026-11-30 19:08:01,205 INFO ====== WebDriver manager ======
+2026-11-30 19:08:02,623 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:08:14,629 INFO www.cdiscount.com note 1 page 8 : 141 ajouts cumules
+2026-11-30 19:08:14,632 INFO ====== WebDriver manager ======
+2026-11-30 19:08:16,107 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:08:27,515 INFO www.cdiscount.com note 2 page 1 : 159 ajouts cumules
+2026-11-30 19:08:27,516 INFO ====== WebDriver manager ======
+2026-11-30 19:08:28,864 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:08:40,800 INFO www.cdiscount.com note 3 page 1 : 179 ajouts cumules
+2026-11-30 19:08:43,801 INFO ====== WebDriver manager ======
+2026-11-30 19:08:45,488 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:08:58,908 INFO www.cdiscount.com note 3 page 2 : 191 ajouts cumules
+2026-11-30 19:08:58,909 INFO ====== WebDriver manager ======
+2026-11-30 19:09:00,179 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:09:15,983 INFO www.cdiscount.com note 4 page 1 : 211 ajouts cumules
+2026-11-30 19:09:18,985 INFO ====== WebDriver manager ======
+2026-11-30 19:09:20,170 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:09:32,329 INFO www.cdiscount.com note 4 page 2 : 231 ajouts cumules
+2026-11-30 19:09:35,332 INFO ====== WebDriver manager ======
+2026-11-30 19:09:36,453 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:09:48,357 INFO www.cdiscount.com note 4 page 3 : 251 ajouts cumules
+2026-11-30 19:09:51,360 INFO ====== WebDriver manager ======
+2026-11-30 19:09:52,493 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:10:03,078 INFO www.cdiscount.com note 4 page 4 : 271 ajouts cumules
+2026-11-30 19:10:06,079 INFO ====== WebDriver manager ======
+2026-11-30 19:10:07,157 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:10:20,341 INFO www.cdiscount.com note 4 page 5 : 291 ajouts cumules
+2026-11-30 19:10:23,343 INFO ====== WebDriver manager ======
+2026-11-30 19:10:24,458 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:10:36,206 INFO www.cdiscount.com note 4 page 6 : 311 ajouts cumules
+2026-11-30 19:10:39,208 INFO ====== WebDriver manager ======
+2026-11-30 19:10:40,333 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:10:53,146 INFO www.cdiscount.com note 4 page 7 : 316 ajouts cumules
+2026-11-30 19:10:53,147 INFO ====== WebDriver manager ======
+2026-11-30 19:10:54,931 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:11:06,392 INFO www.cdiscount.com note 5 page 1 : 336 ajouts cumules
+2026-11-30 19:11:09,393 INFO ====== WebDriver manager ======
+2026-11-30 19:11:10,633 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:11:23,245 INFO www.cdiscount.com note 5 page 2 : 356 ajouts cumules
+2026-11-30 19:11:26,509 INFO ====== WebDriver manager ======
+2026-11-30 19:11:27,676 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:11:40,067 INFO www.cdiscount.com note 5 page 3 : 375 ajouts cumules
+2026-11-30 19:11:43,068 INFO ====== WebDriver manager ======
+2026-11-30 19:11:44,470 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:11:58,062 INFO www.cdiscount.com note 5 page 4 : 395 ajouts cumules
+2026-11-30 19:12:01,064 INFO ====== WebDriver manager ======
+2026-11-30 19:12:02,287 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:12:14,581 INFO www.cdiscount.com note 5 page 5 : 415 ajouts cumules
+2026-11-30 19:12:17,583 INFO ====== WebDriver manager ======
+2026-11-30 19:12:18,711 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:12:30,932 INFO www.cdiscount.com note 5 page 6 : 435 ajouts cumules
+2026-11-30 19:12:33,936 INFO ====== WebDriver manager ======
+2026-11-30 19:12:35,513 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:12:47,402 INFO www.cdiscount.com note 5 page 7 : 455 ajouts cumules
+2026-11-30 19:12:50,403 INFO ====== WebDriver manager ======
+2026-11-30 19:12:51,552 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:13:04,347 INFO www.cdiscount.com note 5 page 8 : 475 ajouts cumules
+2026-11-30 19:13:07,349 INFO ====== WebDriver manager ======
+2026-11-30 19:13:08,434 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:13:19,006 INFO www.cdiscount.com note 5 page 9 : 495 ajouts cumules
+2026-11-30 19:13:22,009 INFO ====== WebDriver manager ======
+2026-11-30 19:13:23,333 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:13:35,721 INFO www.cdiscount.com note 5 page 10 : 515 ajouts cumules
+2026-11-30 19:13:38,724 INFO ====== WebDriver manager ======
+2026-11-30 19:13:39,801 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:13:52,005 ERROR www.cdiscount.com incomplet ; date de collecte inchangee
+Traceback (most recent call last):
+  File "C:\Users\wsham\Documents\FirmFactor\tmp\collecte_incrementale_api.py", line 60, in main
+    if datetime.now(timezone.utc).date() != today:
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wsham\Documents\FirmFactor\scripts\scrape_trustpilot_massif.py", line 337, in fetch_html
+    raise ValueError(f"Redirection inattendue : {driver.current_url}")
+ValueError: Redirection inattendue : https://fr.trustpilot.com/users/connect?redirect=%2Freview%2Fwww.cdiscount.com%3Fdate%3Dlast6months%26page%3D11%26sort%3Drecency%26stars%3D5
+2026-11-30 19:13:52,135 INFO www.fnac.com : reprise depuis 2026-11-08
+2026-11-30 19:13:52,136 INFO ====== WebDriver manager ======
+2026-11-30 19:13:53,460 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:14:04,736 INFO www.fnac.com note 1 page 1 : 20 ajouts cumules
+2026-11-30 19:14:07,737 INFO ====== WebDriver manager ======
+2026-11-30 19:14:09,267 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:14:21,698 INFO www.fnac.com note 1 page 2 : 40 ajouts cumules
+2026-11-30 19:14:24,699 INFO ====== WebDriver manager ======
+2026-11-30 19:14:26,217 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:14:38,173 INFO www.fnac.com note 1 page 3 : 60 ajouts cumules
+2026-11-30 19:14:41,175 INFO ====== WebDriver manager ======
+2026-11-30 19:14:43,914 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:14:55,409 INFO www.fnac.com note 1 page 4 : 80 ajouts cumules
+2026-11-30 19:14:58,411 INFO ====== WebDriver manager ======
+2026-11-30 19:15:00,508 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:15:11,964 INFO www.fnac.com note 1 page 5 : 93 ajouts cumules
+2026-11-30 19:15:14,965 INFO ====== WebDriver manager ======
+2026-11-30 19:15:15,693 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:15:26,592 INFO www.fnac.com note 1 page 6 : 93 ajouts cumules
+2026-11-30 19:15:26,593 INFO ====== WebDriver manager ======
+2026-11-30 19:15:27,267 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:15:36,868 INFO www.fnac.com note 2 page 1 : 98 ajouts cumules
+2026-11-30 19:15:36,869 INFO ====== WebDriver manager ======
+2026-11-30 19:15:37,574 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:15:48,247 INFO www.fnac.com note 3 page 1 : 100 ajouts cumules
+2026-11-30 19:15:48,248 INFO ====== WebDriver manager ======
+2026-11-30 19:15:49,955 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:15:59,548 INFO www.fnac.com note 4 page 1 : 120 ajouts cumules
+2026-11-30 19:16:02,550 INFO ====== WebDriver manager ======
+2026-11-30 19:16:03,499 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:16:15,042 INFO www.fnac.com note 4 page 2 : 129 ajouts cumules
+2026-11-30 19:16:15,042 INFO ====== WebDriver manager ======
+2026-11-30 19:16:15,746 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:16:26,171 INFO www.fnac.com note 5 page 1 : 149 ajouts cumules
+2026-11-30 19:16:29,172 INFO ====== WebDriver manager ======
+2026-11-30 19:16:29,845 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:16:40,102 INFO www.fnac.com note 5 page 2 : 169 ajouts cumules
+2026-11-30 19:16:43,104 INFO ====== WebDriver manager ======
+2026-11-30 19:16:43,839 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:16:54,740 INFO www.fnac.com note 5 page 3 : 189 ajouts cumules
+2026-11-30 19:16:57,741 INFO ====== WebDriver manager ======
+2026-11-30 19:16:58,453 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:17:10,235 INFO www.fnac.com note 5 page 4 : 209 ajouts cumules
+2026-11-30 19:17:13,236 INFO ====== WebDriver manager ======
+2026-11-30 19:17:13,944 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:17:24,513 INFO www.fnac.com note 5 page 5 : 229 ajouts cumules
+2026-11-30 19:17:27,514 INFO ====== WebDriver manager ======
+2026-11-30 19:17:28,208 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:17:39,766 INFO www.fnac.com note 5 page 6 : 249 ajouts cumules
+2026-11-30 19:17:42,767 INFO ====== WebDriver manager ======
+2026-11-30 19:17:43,477 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:17:54,147 INFO www.fnac.com note 5 page 7 : 269 ajouts cumules
+2026-11-30 19:17:57,148 INFO ====== WebDriver manager ======
+2026-11-30 19:17:57,834 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:18:06,929 INFO www.fnac.com note 5 page 8 : 289 ajouts cumules
+2026-11-30 19:18:09,930 INFO ====== WebDriver manager ======
+2026-11-30 19:18:10,639 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:18:19,922 INFO www.fnac.com note 5 page 9 : 309 ajouts cumules
+2026-11-30 19:18:22,924 INFO ====== WebDriver manager ======
+2026-11-30 19:18:23,609 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:18:33,614 INFO www.fnac.com note 5 page 10 : 329 ajouts cumules
+2026-11-30 19:18:36,615 INFO ====== WebDriver manager ======
+2026-11-30 19:18:37,315 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:18:47,792 ERROR www.fnac.com incomplet ; date de collecte inchangee
+Traceback (most recent call last):
+  File "C:\Users\wsham\Documents\FirmFactor\tmp\collecte_incrementale_api.py", line 60, in main
+    if datetime.now(timezone.utc).date() != today:
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wsham\Documents\FirmFactor\scripts\scrape_trustpilot_massif.py", line 337, in fetch_html
+    raise ValueError(f"Redirection inattendue : {driver.current_url}")
+ValueError: Redirection inattendue : https://fr.trustpilot.com/users/connect?redirect=%2Freview%2Fwww.fnac.com%3Fdate%3Dlast6months%26page%3D11%26sort%3Drecency%26stars%3D5
+2026-11-30 19:18:47,976 INFO www.lastminute.com : reprise depuis 2026-11-08
+2026-11-30 19:18:47,977 INFO ====== WebDriver manager ======
+2026-11-30 19:18:48,666 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:18:58,982 INFO www.lastminute.com note 1 page 1 : 20 ajouts cumules
+2026-11-30 19:19:01,983 INFO ====== WebDriver manager ======
+2026-11-30 19:19:02,664 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:19:11,683 INFO www.lastminute.com note 1 page 2 : 40 ajouts cumules
+2026-11-30 19:19:14,684 INFO ====== WebDriver manager ======
+2026-11-30 19:19:15,362 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:19:26,892 INFO www.lastminute.com note 1 page 3 : 60 ajouts cumules
+2026-11-30 19:19:29,893 INFO ====== WebDriver manager ======
+2026-11-30 19:19:30,598 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:19:46,135 INFO www.lastminute.com note 1 page 4 : 80 ajouts cumules
+2026-11-30 19:19:49,136 INFO ====== WebDriver manager ======
+2026-11-30 19:19:50,923 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:20:02,980 INFO www.lastminute.com note 1 page 5 : 92 ajouts cumules
+2026-11-30 19:20:05,981 INFO ====== WebDriver manager ======
+2026-11-30 19:20:07,078 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:20:18,485 INFO www.lastminute.com note 1 page 6 : 92 ajouts cumules
+2026-11-30 19:20:18,488 INFO ====== WebDriver manager ======
+2026-11-30 19:20:19,538 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:20:31,557 INFO www.lastminute.com note 2 page 1 : 112 ajouts cumules
+2026-11-30 19:20:34,559 INFO ====== WebDriver manager ======
+2026-11-30 19:20:35,793 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:20:47,616 INFO www.lastminute.com note 2 page 2 : 115 ajouts cumules
+2026-11-30 19:20:47,616 INFO ====== WebDriver manager ======
+2026-11-30 19:20:48,906 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:21:00,732 INFO www.lastminute.com note 3 page 1 : 135 ajouts cumules
+2026-11-30 19:21:03,733 INFO ====== WebDriver manager ======
+2026-11-30 19:21:05,401 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:21:18,451 INFO www.lastminute.com note 3 page 2 : 155 ajouts cumules
+2026-11-30 19:21:21,458 INFO ====== WebDriver manager ======
+2026-11-30 19:21:22,629 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:21:34,689 INFO www.lastminute.com note 3 page 3 : 170 ajouts cumules
+2026-11-30 19:21:37,691 INFO ====== WebDriver manager ======
+2026-11-30 19:21:38,828 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:21:53,138 INFO www.lastminute.com note 3 page 4 : 170 ajouts cumules
+2026-11-30 19:21:53,146 INFO ====== WebDriver manager ======
+2026-11-30 19:21:55,922 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:22:08,737 INFO www.lastminute.com note 4 page 1 : 190 ajouts cumules
+2026-11-30 19:22:11,738 INFO ====== WebDriver manager ======
+2026-11-30 19:22:13,012 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:22:25,996 INFO www.lastminute.com note 4 page 2 : 210 ajouts cumules
+2026-11-30 19:22:28,998 INFO ====== WebDriver manager ======
+2026-11-30 19:22:30,010 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:22:43,087 INFO www.lastminute.com note 4 page 3 : 230 ajouts cumules
+2026-11-30 19:22:46,091 INFO ====== WebDriver manager ======
+2026-11-30 19:22:47,091 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:22:59,010 INFO www.lastminute.com note 4 page 4 : 250 ajouts cumules
+2026-11-30 19:23:02,012 INFO ====== WebDriver manager ======
+2026-11-30 19:23:03,209 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:23:13,951 INFO www.lastminute.com note 4 page 5 : 270 ajouts cumules
+2026-11-30 19:23:16,953 INFO ====== WebDriver manager ======
+2026-11-30 19:23:18,430 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:23:31,027 INFO www.lastminute.com note 4 page 6 : 290 ajouts cumules
+2026-11-30 19:23:34,029 INFO ====== WebDriver manager ======
+2026-11-30 19:23:35,235 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:23:47,222 INFO www.lastminute.com note 4 page 7 : 310 ajouts cumules
+2026-11-30 19:23:50,225 INFO ====== WebDriver manager ======
+2026-11-30 19:23:51,272 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:24:02,312 INFO www.lastminute.com note 4 page 8 : 315 ajouts cumules
+2026-11-30 19:24:05,315 INFO ====== WebDriver manager ======
+2026-11-30 19:24:06,393 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:24:18,981 INFO www.lastminute.com note 4 page 9 : 315 ajouts cumules
+2026-11-30 19:24:18,982 INFO ====== WebDriver manager ======
+2026-11-30 19:24:20,199 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:24:32,560 INFO www.lastminute.com note 5 page 1 : 335 ajouts cumules
+2026-11-30 19:24:35,570 INFO ====== WebDriver manager ======
+2026-11-30 19:24:41,316 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:25:00,302 INFO www.lastminute.com note 5 page 2 : 355 ajouts cumules
+2026-11-30 19:25:03,311 INFO ====== WebDriver manager ======
+2026-11-30 19:25:05,386 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:25:22,546 INFO www.lastminute.com note 5 page 3 : 375 ajouts cumules
+2026-11-30 19:25:25,550 INFO ====== WebDriver manager ======
+2026-11-30 19:25:27,085 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:25:40,740 INFO www.lastminute.com note 5 page 4 : 395 ajouts cumules
+2026-11-30 19:25:43,742 INFO ====== WebDriver manager ======
+2026-11-30 19:25:45,300 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:25:59,345 INFO www.lastminute.com note 5 page 5 : 415 ajouts cumules
+2026-11-30 19:26:02,347 INFO ====== WebDriver manager ======
+2026-11-30 19:26:05,649 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:26:20,598 INFO www.lastminute.com note 5 page 6 : 435 ajouts cumules
+2026-11-30 19:26:23,600 INFO ====== WebDriver manager ======
+2026-11-30 19:26:24,903 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:26:36,669 INFO www.lastminute.com note 5 page 7 : 455 ajouts cumules
+2026-11-30 19:26:39,671 INFO ====== WebDriver manager ======
+2026-11-30 19:26:41,858 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:26:52,325 INFO www.lastminute.com note 5 page 8 : 475 ajouts cumules
+2026-11-30 19:26:55,326 INFO ====== WebDriver manager ======
+2026-11-30 19:26:56,011 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:27:07,438 INFO www.lastminute.com note 5 page 9 : 495 ajouts cumules
+2026-11-30 19:27:10,439 INFO ====== WebDriver manager ======
+2026-11-30 19:27:11,526 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:27:23,260 INFO www.lastminute.com note 5 page 10 : 515 ajouts cumules
+2026-11-30 19:27:26,261 INFO ====== WebDriver manager ======
+2026-11-30 19:27:26,933 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:27:37,114 ERROR www.lastminute.com incomplet ; date de collecte inchangee
+Traceback (most recent call last):
+  File "C:\Users\wsham\Documents\FirmFactor\tmp\collecte_incrementale_api.py", line 60, in main
+    if datetime.now(timezone.utc).date() != today:
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wsham\Documents\FirmFactor\scripts\scrape_trustpilot_massif.py", line 337, in fetch_html
+    raise ValueError(f"Redirection inattendue : {driver.current_url}")
+ValueError: Redirection inattendue : https://fr.trustpilot.com/users/connect?redirect=%2Freview%2Fwww.lastminute.com%3Fdate%3Dlast6months%26page%3D11%26sort%3Drecency%26stars%3D5
+2026-11-30 19:27:37,390 INFO www.opodo.com : reprise depuis 2026-11-08
+2026-11-30 19:27:37,391 INFO ====== WebDriver manager ======
+2026-11-30 19:27:38,103 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:27:48,104 INFO www.opodo.com note 1 page 1 : 20 ajouts cumules
+2026-11-30 19:27:51,106 INFO ====== WebDriver manager ======
+2026-11-30 19:27:51,790 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:28:02,107 INFO www.opodo.com note 1 page 2 : 40 ajouts cumules
+2026-11-30 19:28:05,109 INFO ====== WebDriver manager ======
+2026-11-30 19:28:05,790 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:28:16,316 INFO www.opodo.com note 1 page 3 : 60 ajouts cumules
+2026-11-30 19:28:19,317 INFO ====== WebDriver manager ======
+2026-11-30 19:28:20,009 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:28:31,715 INFO www.opodo.com note 1 page 4 : 61 ajouts cumules
+2026-11-30 19:28:31,716 INFO ====== WebDriver manager ======
+2026-11-30 19:28:32,390 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:28:41,692 INFO www.opodo.com note 2 page 1 : 65 ajouts cumules
+2026-11-30 19:28:41,693 INFO ====== WebDriver manager ======
+2026-11-30 19:28:42,369 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:28:52,679 INFO www.opodo.com note 3 page 1 : 74 ajouts cumules
+2026-11-30 19:28:52,679 INFO ====== WebDriver manager ======
+2026-11-30 19:28:53,373 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:29:04,457 INFO www.opodo.com note 4 page 1 : 94 ajouts cumules
+2026-11-30 19:29:07,458 INFO ====== WebDriver manager ======
+2026-11-30 19:29:08,170 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:29:35,489 INFO www.opodo.com note 4 page 2 : 113 ajouts cumules
+2026-11-30 19:29:38,491 INFO ====== WebDriver manager ======
+2026-11-30 19:29:39,177 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:29:48,262 INFO www.opodo.com note 4 page 3 : 113 ajouts cumules
+2026-11-30 19:29:48,263 INFO ====== WebDriver manager ======
+2026-11-30 19:29:48,942 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:29:59,498 INFO www.opodo.com note 5 page 1 : 133 ajouts cumules
+2026-11-30 19:30:02,500 INFO ====== WebDriver manager ======
+2026-11-30 19:30:03,192 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:30:13,427 INFO www.opodo.com note 5 page 2 : 153 ajouts cumules
+2026-11-30 19:30:16,429 INFO ====== WebDriver manager ======
+2026-11-30 19:30:17,134 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:30:27,166 INFO www.opodo.com note 5 page 3 : 173 ajouts cumules
+2026-11-30 19:30:30,168 INFO ====== WebDriver manager ======
+2026-11-30 19:30:31,437 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:30:43,468 INFO www.opodo.com note 5 page 4 : 193 ajouts cumules
+2026-11-30 19:30:46,469 INFO ====== WebDriver manager ======
+2026-11-30 19:30:47,287 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:30:58,115 INFO www.opodo.com note 5 page 5 : 212 ajouts cumules
+2026-11-30 19:31:01,117 INFO ====== WebDriver manager ======
+2026-11-30 19:31:01,796 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:31:11,002 INFO www.opodo.com note 5 page 6 : 232 ajouts cumules
+2026-11-30 19:31:14,004 INFO ====== WebDriver manager ======
+2026-11-30 19:31:14,696 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:31:26,359 INFO www.opodo.com note 5 page 7 : 252 ajouts cumules
+2026-11-30 19:31:29,360 INFO ====== WebDriver manager ======
+2026-11-30 19:31:30,053 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:31:41,293 INFO www.opodo.com note 5 page 8 : 272 ajouts cumules
+2026-11-30 19:31:44,294 INFO ====== WebDriver manager ======
+2026-11-30 19:31:44,990 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:31:56,799 INFO www.opodo.com note 5 page 9 : 292 ajouts cumules
+2026-11-30 19:31:59,800 INFO ====== WebDriver manager ======
+2026-11-30 19:32:00,503 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:32:11,388 INFO www.opodo.com note 5 page 10 : 312 ajouts cumules
+2026-11-30 19:32:14,389 INFO ====== WebDriver manager ======
+2026-11-30 19:32:15,077 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:32:25,226 ERROR www.opodo.com incomplet ; date de collecte inchangee
+Traceback (most recent call last):
+  File "C:\Users\wsham\Documents\FirmFactor\tmp\collecte_incrementale_api.py", line 60, in main
+    if datetime.now(timezone.utc).date() != today:
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wsham\Documents\FirmFactor\scripts\scrape_trustpilot_massif.py", line 337, in fetch_html
+    raise ValueError(f"Redirection inattendue : {driver.current_url}")
+ValueError: Redirection inattendue : https://fr.trustpilot.com/users/connect?redirect=%2Freview%2Fwww.opodo.com%3Fdate%3Dlast6months%26page%3D11%26sort%3Drecency%26stars%3D5
+2026-11-30 19:32:25,377 INFO www.promovacances.com : reprise depuis 2026-11-08
+2026-11-30 19:32:25,378 INFO ====== WebDriver manager ======
+2026-11-30 19:32:26,077 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:32:37,773 INFO www.promovacances.com note 1 page 1 : 19 ajouts cumules
+2026-11-30 19:32:40,775 INFO ====== WebDriver manager ======
+2026-11-30 19:32:41,459 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:32:53,298 INFO www.promovacances.com note 1 page 2 : 19 ajouts cumules
+2026-11-30 19:32:53,299 INFO ====== WebDriver manager ======
+2026-11-30 19:32:53,989 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:33:04,933 INFO www.promovacances.com note 2 page 1 : 24 ajouts cumules
+2026-11-30 19:33:04,934 INFO ====== WebDriver manager ======
+2026-11-30 19:33:05,613 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:33:15,075 INFO www.promovacances.com note 3 page 1 : 31 ajouts cumules
+2026-11-30 19:33:15,076 INFO ====== WebDriver manager ======
+2026-11-30 19:33:15,830 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:33:24,962 INFO www.promovacances.com note 4 page 1 : 51 ajouts cumules
+2026-11-30 19:33:27,964 INFO ====== WebDriver manager ======
+2026-11-30 19:33:28,627 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:33:39,033 INFO www.promovacances.com note 4 page 2 : 57 ajouts cumules
+2026-11-30 19:33:39,034 INFO ====== WebDriver manager ======
+2026-11-30 19:33:39,718 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:33:50,503 INFO www.promovacances.com note 5 page 1 : 77 ajouts cumules
+2026-11-30 19:33:53,504 INFO ====== WebDriver manager ======
+2026-11-30 19:33:54,168 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:34:05,340 INFO www.promovacances.com note 5 page 2 : 97 ajouts cumules
+2026-11-30 19:34:08,341 INFO ====== WebDriver manager ======
+2026-11-30 19:34:08,995 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:34:21,066 INFO www.promovacances.com note 5 page 3 : 117 ajouts cumules
+2026-11-30 19:34:24,068 INFO ====== WebDriver manager ======
+2026-11-30 19:34:24,747 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:34:36,293 INFO www.promovacances.com note 5 page 4 : 119 ajouts cumules
+2026-11-30 19:34:36,427 INFO www.promovacances.com termine : 10 pages, 119 nouveaux avis
+2026-11-30 19:34:36,641 INFO www.thepackengers.com : reprise depuis 2026-11-08
+2026-11-30 19:34:36,642 INFO ====== WebDriver manager ======
+2026-11-30 19:34:37,317 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:34:48,128 INFO www.thepackengers.com note 1 page 1 : 18 ajouts cumules
+2026-11-30 19:34:51,130 INFO ====== WebDriver manager ======
+2026-11-30 19:34:51,815 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:35:02,455 INFO www.thepackengers.com note 1 page 2 : 18 ajouts cumules
+2026-11-30 19:35:02,456 INFO ====== WebDriver manager ======
+2026-11-30 19:35:03,131 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:35:13,023 INFO www.thepackengers.com note 2 page 1 : 29 ajouts cumules
+2026-11-30 19:35:13,024 INFO ====== WebDriver manager ======
+2026-11-30 19:35:13,683 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:35:24,338 INFO www.thepackengers.com note 3 page 1 : 39 ajouts cumules
+2026-11-30 19:35:24,339 INFO ====== WebDriver manager ======
+2026-11-30 19:35:25,002 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:35:36,597 INFO www.thepackengers.com note 4 page 1 : 59 ajouts cumules
+2026-11-30 19:35:39,598 INFO ====== WebDriver manager ======
+2026-11-30 19:35:40,274 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:35:50,012 INFO www.thepackengers.com note 4 page 2 : 61 ajouts cumules
+2026-11-30 19:35:50,013 INFO ====== WebDriver manager ======
+2026-11-30 19:35:50,689 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:36:02,099 INFO www.thepackengers.com note 5 page 1 : 81 ajouts cumules
+2026-11-30 19:36:05,101 INFO ====== WebDriver manager ======
+2026-11-30 19:36:05,837 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:36:16,074 INFO www.thepackengers.com note 5 page 2 : 101 ajouts cumules
+2026-11-30 19:36:19,076 INFO ====== WebDriver manager ======
+2026-11-30 19:36:19,738 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:36:29,500 INFO www.thepackengers.com note 5 page 3 : 121 ajouts cumules
+2026-11-30 19:36:32,501 INFO ====== WebDriver manager ======
+2026-11-30 19:36:33,157 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:36:42,779 INFO www.thepackengers.com note 5 page 4 : 141 ajouts cumules
+2026-11-30 19:36:45,780 INFO ====== WebDriver manager ======
+2026-11-30 19:36:46,599 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:36:55,657 INFO www.thepackengers.com note 5 page 5 : 161 ajouts cumules
+2026-11-30 19:36:58,658 INFO ====== WebDriver manager ======
+2026-11-30 19:36:59,342 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:37:09,834 INFO www.thepackengers.com note 5 page 6 : 181 ajouts cumules
+2026-11-30 19:37:12,835 INFO ====== WebDriver manager ======
+2026-11-30 19:37:13,614 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:37:23,866 INFO www.thepackengers.com note 5 page 7 : 201 ajouts cumules
+2026-11-30 19:37:26,868 INFO ====== WebDriver manager ======
+2026-11-30 19:37:27,609 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:37:39,390 INFO www.thepackengers.com note 5 page 8 : 221 ajouts cumules
+2026-11-30 19:37:42,391 INFO ====== WebDriver manager ======
+2026-11-30 19:37:43,128 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:37:52,659 INFO www.thepackengers.com note 5 page 9 : 241 ajouts cumules
+2026-11-30 19:37:55,660 INFO ====== WebDriver manager ======
+2026-11-30 19:37:56,391 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:38:07,664 INFO www.thepackengers.com note 5 page 10 : 261 ajouts cumules
+2026-11-30 19:38:10,666 INFO ====== WebDriver manager ======
+2026-11-30 19:38:11,388 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:38:22,962 ERROR www.thepackengers.com incomplet ; date de collecte inchangee
+Traceback (most recent call last):
+  File "C:\Users\wsham\Documents\FirmFactor\tmp\collecte_incrementale_api.py", line 60, in main
+    if datetime.now(timezone.utc).date() != today:
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wsham\Documents\FirmFactor\scripts\scrape_trustpilot_massif.py", line 337, in fetch_html
+    raise ValueError(f"Redirection inattendue : {driver.current_url}")
+ValueError: Redirection inattendue : https://fr.trustpilot.com/users/connect?redirect=%2Freview%2Fwww.thepackengers.com%3Fdate%3Dlast6months%26page%3D11%26sort%3Drecency%26stars%3D5
+2026-11-30 19:38:23,119 INFO www.voyage-prive.com : reprise depuis 2026-11-08
+2026-11-30 19:38:23,120 INFO ====== WebDriver manager ======
+2026-11-30 19:38:23,887 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:38:34,174 INFO www.voyage-prive.com note 1 page 1 : 20 ajouts cumules
+2026-11-30 19:38:37,176 INFO ====== WebDriver manager ======
+2026-11-30 19:38:37,882 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:38:50,667 INFO www.voyage-prive.com note 1 page 2 : 22 ajouts cumules
+2026-11-30 19:38:50,668 INFO ====== WebDriver manager ======
+2026-11-30 19:38:51,378 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:39:03,347 INFO www.voyage-prive.com note 2 page 1 : 32 ajouts cumules
+2026-11-30 19:39:03,347 INFO ====== WebDriver manager ======
+2026-11-30 19:39:04,062 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:39:14,262 INFO www.voyage-prive.com note 3 page 1 : 48 ajouts cumules
+2026-11-30 19:39:17,264 INFO ====== WebDriver manager ======
+2026-11-30 19:39:18,149 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:39:29,475 INFO www.voyage-prive.com note 3 page 2 : 48 ajouts cumules
+2026-11-30 19:39:29,476 INFO ====== WebDriver manager ======
+2026-11-30 19:39:30,236 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:39:40,954 INFO www.voyage-prive.com note 4 page 1 : 68 ajouts cumules
+2026-11-30 19:39:43,956 INFO ====== WebDriver manager ======
+2026-11-30 19:39:44,720 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:39:55,471 INFO www.voyage-prive.com note 4 page 2 : 88 ajouts cumules
+2026-11-30 19:39:58,472 INFO ====== WebDriver manager ======
+2026-11-30 19:39:59,192 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:40:09,176 INFO www.voyage-prive.com note 4 page 3 : 108 ajouts cumules
+2026-11-30 19:40:12,177 INFO ====== WebDriver manager ======
+2026-11-30 19:40:12,890 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:40:24,410 INFO www.voyage-prive.com note 4 page 4 : 122 ajouts cumules
+2026-11-30 19:40:27,411 INFO ====== WebDriver manager ======
+2026-11-30 19:40:29,087 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:40:39,353 INFO www.voyage-prive.com note 4 page 5 : 122 ajouts cumules
+2026-11-30 19:40:39,354 INFO ====== WebDriver manager ======
+2026-11-30 19:40:40,081 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:40:49,487 INFO www.voyage-prive.com note 5 page 1 : 142 ajouts cumules
+2026-11-30 19:40:52,488 INFO ====== WebDriver manager ======
+2026-11-30 19:40:53,275 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:41:03,185 INFO www.voyage-prive.com note 5 page 2 : 162 ajouts cumules
+2026-11-30 19:41:06,187 INFO ====== WebDriver manager ======
+2026-11-30 19:41:06,893 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:41:16,754 INFO www.voyage-prive.com note 5 page 3 : 182 ajouts cumules
+2026-11-30 19:41:19,755 INFO ====== WebDriver manager ======
+2026-11-30 19:41:20,498 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:41:32,071 INFO www.voyage-prive.com note 5 page 4 : 202 ajouts cumules
+2026-11-30 19:41:35,073 INFO ====== WebDriver manager ======
+2026-11-30 19:41:35,824 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:41:46,361 INFO www.voyage-prive.com note 5 page 5 : 222 ajouts cumules
+2026-11-30 19:41:49,363 INFO ====== WebDriver manager ======
+2026-11-30 19:41:50,083 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:41:59,543 INFO www.voyage-prive.com note 5 page 6 : 242 ajouts cumules
+2026-11-30 19:42:02,544 INFO ====== WebDriver manager ======
+2026-11-30 19:42:03,257 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:42:12,298 INFO www.voyage-prive.com note 5 page 7 : 262 ajouts cumules
+2026-11-30 19:42:15,300 INFO ====== WebDriver manager ======
+2026-11-30 19:42:16,028 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:42:25,760 INFO www.voyage-prive.com note 5 page 8 : 282 ajouts cumules
+2026-11-30 19:42:28,762 INFO ====== WebDriver manager ======
+2026-11-30 19:42:29,471 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:42:38,712 INFO www.voyage-prive.com note 5 page 9 : 302 ajouts cumules
+2026-11-30 19:42:41,714 INFO ====== WebDriver manager ======
+2026-11-30 19:42:42,476 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:42:52,796 INFO www.voyage-prive.com note 5 page 10 : 322 ajouts cumules
+2026-11-30 19:42:55,798 INFO ====== WebDriver manager ======
+2026-11-30 19:42:56,519 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:43:06,224 ERROR www.voyage-prive.com incomplet ; date de collecte inchangee
+Traceback (most recent call last):
+  File "C:\Users\wsham\Documents\FirmFactor\tmp\collecte_incrementale_api.py", line 60, in main
+    if datetime.now(timezone.utc).date() != today:
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wsham\Documents\FirmFactor\scripts\scrape_trustpilot_massif.py", line 337, in fetch_html
+    raise ValueError(f"Redirection inattendue : {driver.current_url}")
+ValueError: Redirection inattendue : https://fr.trustpilot.com/users/connect?redirect=%2Freview%2Fwww.voyage-prive.com%3Fdate%3Dlast6months%26page%3D11%26sort%3Drecency%26stars%3D5
+2026-11-30 19:43:06,371 INFO asendia.com : reprise depuis 2026-11-08
+2026-11-30 19:43:06,372 INFO ====== WebDriver manager ======
+2026-11-30 19:43:07,087 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:43:17,047 INFO asendia.com note toutes page 1 : 4 ajouts cumules
+2026-11-30 19:43:17,218 INFO asendia.com termine : 1 pages, 4 nouveaux avis
+2026-11-30 19:43:17,337 INFO ecoparcel.eu : reprise depuis 2026-11-05
+2026-11-30 19:43:17,338 INFO ====== WebDriver manager ======
+2026-11-30 19:43:18,050 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:43:27,383 INFO ecoparcel.eu note toutes page 1 : 9 ajouts cumules
+2026-11-30 19:43:27,501 INFO ecoparcel.eu termine : 1 pages, 9 nouveaux avis
+2026-11-30 19:43:27,633 INFO eurosender.com : reprise depuis 2026-11-07
+2026-11-30 19:43:27,634 INFO ====== WebDriver manager ======
+2026-11-30 19:43:28,339 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:43:40,180 INFO eurosender.com note toutes page 1 : 12 ajouts cumules
+2026-11-30 19:43:40,294 INFO eurosender.com termine : 1 pages, 12 nouveaux avis
+2026-11-30 19:43:40,425 INFO flixbus.fr : reprise depuis 2026-11-08
+2026-11-30 19:43:40,426 INFO ====== WebDriver manager ======
+2026-11-30 19:43:41,148 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:43:51,573 INFO flixbus.fr note toutes page 1 : 20 ajouts cumules
+2026-11-30 19:43:54,575 INFO ====== WebDriver manager ======
+2026-11-30 19:43:55,293 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:44:04,537 INFO flixbus.fr note toutes page 2 : 40 ajouts cumules
+2026-11-30 19:44:07,538 INFO ====== WebDriver manager ======
+2026-11-30 19:44:08,258 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:44:19,210 INFO flixbus.fr note toutes page 3 : 50 ajouts cumules
+2026-11-30 19:44:19,451 INFO flixbus.fr termine : 3 pages, 50 nouveaux avis
+2026-11-30 19:44:19,575 INFO gls-france.com : reprise depuis 2026-11-08
+2026-11-30 19:44:19,576 INFO ====== WebDriver manager ======
+2026-11-30 19:44:20,296 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:44:31,237 INFO gls-france.com note toutes page 1 : 20 ajouts cumules
+2026-11-30 19:44:34,239 INFO ====== WebDriver manager ======
+2026-11-30 19:44:34,957 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:44:46,701 INFO gls-france.com note toutes page 2 : 40 ajouts cumules
+2026-11-30 19:44:49,703 INFO ====== WebDriver manager ======
+2026-11-30 19:44:50,408 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:45:02,429 INFO gls-france.com note toutes page 3 : 60 ajouts cumules
+2026-11-30 19:45:05,430 INFO ====== WebDriver manager ======
+2026-11-30 19:45:06,141 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:45:17,504 INFO gls-france.com note toutes page 4 : 80 ajouts cumules
+2026-11-30 19:45:20,506 INFO ====== WebDriver manager ======
+2026-11-30 19:45:21,241 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:45:33,034 INFO gls-france.com note toutes page 5 : 100 ajouts cumules
+2026-11-30 19:45:36,035 INFO ====== WebDriver manager ======
+2026-11-30 19:45:36,774 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:45:47,705 INFO gls-france.com note toutes page 6 : 120 ajouts cumules
+2026-11-30 19:45:50,706 INFO ====== WebDriver manager ======
+2026-11-30 19:45:51,501 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:46:03,076 INFO gls-france.com note toutes page 7 : 140 ajouts cumules
+2026-11-30 19:46:06,078 INFO ====== WebDriver manager ======
+2026-11-30 19:46:06,827 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:46:16,973 INFO gls-france.com note toutes page 8 : 152 ajouts cumules
+2026-11-30 19:46:19,974 INFO ====== WebDriver manager ======
+2026-11-30 19:46:20,683 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:46:29,814 INFO gls-france.com note toutes page 9 : 152 ajouts cumules
+2026-11-30 19:46:29,925 INFO gls-france.com termine : 9 pages, 152 nouveaux avis
+2026-11-30 19:46:30,057 INFO kiwi.com : reprise depuis 2026-11-08
+2026-11-30 19:46:30,058 INFO ====== WebDriver manager ======
+2026-11-30 19:46:30,773 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:46:42,177 INFO kiwi.com note toutes page 1 : 20 ajouts cumules
+2026-11-30 19:46:45,179 INFO ====== WebDriver manager ======
+2026-11-30 19:46:45,852 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:46:55,343 INFO kiwi.com note toutes page 2 : 40 ajouts cumules
+2026-11-30 19:46:58,344 INFO ====== WebDriver manager ======
+2026-11-30 19:46:59,008 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:47:09,672 INFO kiwi.com note toutes page 3 : 60 ajouts cumules
+2026-11-30 19:47:12,673 INFO ====== WebDriver manager ======
+2026-11-30 19:47:13,340 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:47:22,559 INFO kiwi.com note toutes page 4 : 80 ajouts cumules
+2026-11-30 19:47:25,561 INFO ====== WebDriver manager ======
+2026-11-30 19:47:26,229 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:47:36,708 INFO kiwi.com note toutes page 5 : 100 ajouts cumules
+2026-11-30 19:47:39,710 INFO ====== WebDriver manager ======
+2026-11-30 19:47:40,378 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:47:49,945 INFO kiwi.com note toutes page 6 : 120 ajouts cumules
+2026-11-30 19:47:52,947 INFO ====== WebDriver manager ======
+2026-11-30 19:47:53,649 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:48:04,259 INFO kiwi.com note toutes page 7 : 139 ajouts cumules
+2026-11-30 19:48:07,260 INFO ====== WebDriver manager ======
+2026-11-30 19:48:07,917 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:48:18,828 INFO kiwi.com note toutes page 8 : 139 ajouts cumules
+2026-11-30 19:48:18,952 INFO kiwi.com termine : 8 pages, 139 nouveaux avis
+2026-11-30 19:48:19,057 INFO laredoute.com : reprise depuis 2026-11-08
+2026-11-30 19:48:19,058 INFO ====== WebDriver manager ======
+2026-11-30 19:48:19,724 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:48:30,400 INFO laredoute.com note toutes page 1 : 13 ajouts cumules
+2026-11-30 19:48:30,550 INFO laredoute.com termine : 1 pages, 13 nouveaux avis
+2026-11-30 19:48:30,666 INFO maisonsdumonde.com/fr : reprise depuis 2026-11-08
+2026-11-30 19:48:30,667 INFO ====== WebDriver manager ======
+2026-11-30 19:48:31,351 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:48:40,792 INFO maisonsdumonde.com/fr note toutes page 1 : 20 ajouts cumules
+2026-11-30 19:48:43,794 INFO ====== WebDriver manager ======
+2026-11-30 19:48:44,545 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:48:53,699 INFO maisonsdumonde.com/fr note toutes page 2 : 40 ajouts cumules
+2026-11-30 19:48:56,702 INFO ====== WebDriver manager ======
+2026-11-30 19:48:57,373 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:49:07,982 INFO maisonsdumonde.com/fr note toutes page 3 : 51 ajouts cumules
+2026-11-30 19:49:08,092 INFO maisonsdumonde.com/fr termine : 3 pages, 51 nouveaux avis
+2026-11-30 19:49:08,217 INFO manomano.fr : reprise depuis 2026-11-08
+2026-11-30 19:49:08,218 INFO ====== WebDriver manager ======
+2026-11-30 19:49:08,874 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:49:18,155 INFO manomano.fr note toutes page 1 : 20 ajouts cumules
+2026-11-30 19:49:21,156 INFO ====== WebDriver manager ======
+2026-11-30 19:49:22,089 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:49:32,484 INFO manomano.fr note toutes page 2 : 40 ajouts cumules
+2026-11-30 19:49:35,486 INFO ====== WebDriver manager ======
+2026-11-30 19:49:36,174 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:49:45,605 INFO manomano.fr note toutes page 3 : 60 ajouts cumules
+2026-11-30 19:49:48,606 INFO ====== WebDriver manager ======
+2026-11-30 19:49:49,277 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:49:59,815 INFO manomano.fr note toutes page 4 : 80 ajouts cumules
+2026-11-30 19:50:02,817 INFO ====== WebDriver manager ======
+2026-11-30 19:50:03,467 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:50:14,506 INFO manomano.fr note toutes page 5 : 100 ajouts cumules
+2026-11-30 19:50:17,508 INFO ====== WebDriver manager ======
+2026-11-30 19:50:18,177 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:50:28,740 INFO manomano.fr note toutes page 6 : 120 ajouts cumules
+2026-11-30 19:50:31,741 INFO ====== WebDriver manager ======
+2026-11-30 19:50:32,396 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:50:43,817 INFO manomano.fr note toutes page 7 : 140 ajouts cumules
+2026-11-30 19:50:46,819 INFO ====== WebDriver manager ======
+2026-11-30 19:50:47,550 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:50:58,533 INFO manomano.fr note toutes page 8 : 156 ajouts cumules
+2026-11-30 19:51:01,534 INFO ====== WebDriver manager ======
+2026-11-30 19:51:02,195 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:51:13,898 INFO manomano.fr note toutes page 9 : 156 ajouts cumules
+2026-11-30 19:51:14,019 INFO manomano.fr termine : 9 pages, 156 nouveaux avis
+2026-11-30 19:51:14,139 INFO omio.com : reprise depuis 2026-11-08
+2026-11-30 19:51:14,140 INFO ====== WebDriver manager ======
+2026-11-30 19:51:14,811 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:51:26,382 INFO omio.com note toutes page 1 : 8 ajouts cumules
+2026-11-30 19:51:26,510 INFO omio.com termine : 1 pages, 8 nouveaux avis
+2026-11-30 19:51:26,620 INFO sendmybag.com : reprise depuis 2026-11-02
+2026-11-30 19:51:26,621 INFO ====== WebDriver manager ======
+2026-11-30 19:51:27,295 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:51:38,057 INFO sendmybag.com note toutes page 1 : 3 ajouts cumules
+2026-11-30 19:51:38,167 INFO sendmybag.com termine : 1 pages, 3 nouveaux avis
+2026-11-30 19:51:38,298 INFO sncf-connect.com : reprise depuis 2026-11-08
+2026-11-30 19:51:38,300 INFO ====== WebDriver manager ======
+2026-11-30 19:51:38,987 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:51:49,289 INFO sncf-connect.com note toutes page 1 : 10 ajouts cumules
+2026-11-30 19:51:49,526 INFO sncf-connect.com termine : 1 pages, 10 nouveaux avis
+2026-11-30 19:51:49,682 INFO temu.com : reprise depuis 2026-11-08
+2026-11-30 19:51:49,683 INFO ====== WebDriver manager ======
+2026-11-30 19:51:50,357 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:52:01,586 INFO temu.com note toutes page 1 : 20 ajouts cumules
+2026-11-30 19:52:04,587 INFO ====== WebDriver manager ======
+2026-11-30 19:52:05,281 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:52:15,000 INFO temu.com note toutes page 2 : 40 ajouts cumules
+2026-11-30 19:52:18,001 INFO ====== WebDriver manager ======
+2026-11-30 19:52:18,675 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:52:28,473 INFO temu.com note toutes page 3 : 60 ajouts cumules
+2026-11-30 19:52:31,474 INFO ====== WebDriver manager ======
+2026-11-30 19:52:32,143 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:52:42,129 INFO temu.com note toutes page 4 : 63 ajouts cumules
+2026-11-30 19:52:42,244 INFO temu.com termine : 4 pages, 63 nouveaux avis
+2026-11-30 19:52:42,354 INFO upela.com : reprise depuis 2026-11-08
+2026-11-30 19:52:42,355 INFO ====== WebDriver manager ======
+2026-11-30 19:52:43,025 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:52:52,495 INFO upela.com note toutes page 1 : 20 ajouts cumules
+2026-11-30 19:52:55,496 INFO ====== WebDriver manager ======
+2026-11-30 19:52:56,171 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:53:06,012 INFO upela.com note toutes page 2 : 40 ajouts cumules
+2026-11-30 19:53:09,013 INFO ====== WebDriver manager ======
+2026-11-30 19:53:09,658 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:53:20,237 INFO upela.com note toutes page 3 : 60 ajouts cumules
+2026-11-30 19:53:23,238 INFO ====== WebDriver manager ======
+2026-11-30 19:53:23,907 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:53:33,285 INFO upela.com note toutes page 4 : 80 ajouts cumules
+2026-11-30 19:53:36,286 INFO ====== WebDriver manager ======
+2026-11-30 19:53:37,003 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:53:48,597 INFO upela.com note toutes page 5 : 100 ajouts cumules
+2026-11-30 19:53:51,598 INFO ====== WebDriver manager ======
+2026-11-30 19:53:52,289 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:54:04,196 INFO upela.com note toutes page 6 : 120 ajouts cumules
+2026-11-30 19:54:07,197 INFO ====== WebDriver manager ======
+2026-11-30 19:54:07,864 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:54:19,297 INFO upela.com note toutes page 7 : 123 ajouts cumules
+2026-11-30 19:54:19,419 INFO upela.com termine : 7 pages, 123 nouveaux avis
+2026-11-30 19:54:19,527 INFO www.airbnb.com : reprise depuis 2026-11-08
+2026-11-30 19:54:19,528 INFO ====== WebDriver manager ======
+2026-11-30 19:54:20,201 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:54:29,220 INFO www.airbnb.com note toutes page 1 : 19 ajouts cumules
+2026-11-30 19:54:32,222 INFO ====== WebDriver manager ======
+2026-11-30 19:54:32,889 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:54:43,858 INFO www.airbnb.com note toutes page 2 : 19 ajouts cumules
+2026-11-30 19:54:43,995 INFO www.airbnb.com termine : 2 pages, 19 nouveaux avis
+2026-11-30 19:54:44,093 INFO www.airfrance.fr : reprise depuis 2026-11-08
+2026-11-30 19:54:44,094 INFO ====== WebDriver manager ======
+2026-11-30 19:54:44,759 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:54:54,687 INFO www.airfrance.fr note toutes page 1 : 20 ajouts cumules
+2026-11-30 19:54:57,689 INFO ====== WebDriver manager ======
+2026-11-30 19:54:58,444 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:55:08,382 INFO www.airfrance.fr note toutes page 2 : 40 ajouts cumules
+2026-11-30 19:55:11,383 INFO ====== WebDriver manager ======
+2026-11-30 19:55:12,060 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:55:22,635 INFO www.airfrance.fr note toutes page 3 : 40 ajouts cumules
+2026-11-30 19:55:22,777 INFO www.airfrance.fr termine : 3 pages, 40 nouveaux avis
+2026-11-30 19:55:22,916 INFO www.aliexpress.com : reprise depuis 2026-11-08
+2026-11-30 19:55:22,918 INFO ====== WebDriver manager ======
+2026-11-30 19:55:23,615 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:55:33,697 INFO www.aliexpress.com note toutes page 1 : 20 ajouts cumules
+2026-11-30 19:55:36,698 INFO ====== WebDriver manager ======
+2026-11-30 19:55:37,419 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:55:47,671 INFO www.aliexpress.com note toutes page 2 : 40 ajouts cumules
+2026-11-30 19:55:50,672 INFO ====== WebDriver manager ======
+2026-11-30 19:55:51,356 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:56:00,662 INFO www.aliexpress.com note toutes page 3 : 60 ajouts cumules
+2026-11-30 19:56:03,663 INFO ====== WebDriver manager ======
+2026-11-30 19:56:04,342 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:56:14,884 INFO www.aliexpress.com note toutes page 4 : 80 ajouts cumules
+2026-11-30 19:56:17,886 INFO ====== WebDriver manager ======
+2026-11-30 19:56:18,581 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:56:29,003 INFO www.aliexpress.com note toutes page 5 : 95 ajouts cumules
+2026-11-30 19:56:32,005 INFO ====== WebDriver manager ======
+2026-11-30 19:56:32,688 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:56:44,171 INFO www.aliexpress.com note toutes page 6 : 95 ajouts cumules
+2026-11-30 19:56:44,326 INFO www.aliexpress.com termine : 6 pages, 95 nouveaux avis
+2026-11-30 19:56:44,443 INFO www.booking.com : reprise depuis 2026-11-08
+2026-11-30 19:56:44,444 INFO ====== WebDriver manager ======
+2026-11-30 19:56:45,136 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:56:55,091 INFO www.booking.com note toutes page 1 : 20 ajouts cumules
+2026-11-30 19:56:58,092 INFO ====== WebDriver manager ======
+2026-11-30 19:56:58,754 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:57:10,156 INFO www.booking.com note toutes page 2 : 40 ajouts cumules
+2026-11-30 19:57:13,157 INFO ====== WebDriver manager ======
+2026-11-30 19:57:13,840 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:57:25,562 INFO www.booking.com note toutes page 3 : 60 ajouts cumules
+2026-11-30 19:57:28,564 INFO ====== WebDriver manager ======
+2026-11-30 19:57:29,254 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:57:38,537 INFO www.booking.com note toutes page 4 : 80 ajouts cumules
+2026-11-30 19:57:41,538 INFO ====== WebDriver manager ======
+2026-11-30 19:57:42,204 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:57:51,452 INFO www.booking.com note toutes page 5 : 100 ajouts cumules
+2026-11-30 19:57:54,453 INFO ====== WebDriver manager ======
+2026-11-30 19:57:55,145 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:58:06,814 INFO www.booking.com note toutes page 6 : 120 ajouts cumules
+2026-11-30 19:58:09,816 INFO ====== WebDriver manager ======
+2026-11-30 19:58:10,488 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:58:21,030 INFO www.booking.com note toutes page 7 : 139 ajouts cumules
+2026-11-30 19:58:24,031 INFO ====== WebDriver manager ======
+2026-11-30 19:58:24,710 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:58:34,501 INFO www.booking.com note toutes page 8 : 139 ajouts cumules
+2026-11-30 19:58:34,627 INFO www.booking.com termine : 8 pages, 139 nouveaux avis
+2026-11-30 19:58:34,782 INFO www.boxtal.com : reprise depuis 2026-11-08
+2026-11-30 19:58:34,783 INFO ====== WebDriver manager ======
+2026-11-30 19:58:35,457 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:58:46,735 INFO www.boxtal.com note toutes page 1 : 20 ajouts cumules
+2026-11-30 19:58:49,736 INFO ====== WebDriver manager ======
+2026-11-30 19:58:50,407 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:59:01,558 INFO www.boxtal.com note toutes page 2 : 23 ajouts cumules
+2026-11-30 19:59:01,670 INFO www.boxtal.com termine : 2 pages, 23 nouveaux avis
+2026-11-30 19:59:01,778 INFO www.carrefour.fr : reprise depuis 2026-11-08
+2026-11-30 19:59:01,779 INFO ====== WebDriver manager ======
+2026-11-30 19:59:02,448 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:59:13,003 INFO www.carrefour.fr note toutes page 1 : 20 ajouts cumules
+2026-11-30 19:59:16,004 INFO ====== WebDriver manager ======
+2026-11-30 19:59:16,671 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:59:26,927 INFO www.carrefour.fr note toutes page 2 : 40 ajouts cumules
+2026-11-30 19:59:29,929 INFO ====== WebDriver manager ======
+2026-11-30 19:59:30,641 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:59:41,390 INFO www.carrefour.fr note toutes page 3 : 54 ajouts cumules
+2026-11-30 19:59:41,564 INFO www.carrefour.fr termine : 3 pages, 54 nouveaux avis
+2026-11-30 19:59:41,686 INFO www.castorama.fr : reprise depuis 2026-11-08
+2026-11-30 19:59:41,687 INFO ====== WebDriver manager ======
+2026-11-30 19:59:42,378 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 19:59:53,283 INFO www.castorama.fr note toutes page 1 : 20 ajouts cumules
+2026-11-30 19:59:56,285 INFO ====== WebDriver manager ======
+2026-11-30 19:59:56,976 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:00:06,452 INFO www.castorama.fr note toutes page 2 : 38 ajouts cumules
+2026-11-30 20:00:09,454 INFO ====== WebDriver manager ======
+2026-11-30 20:00:10,117 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:00:21,430 INFO www.castorama.fr note toutes page 3 : 38 ajouts cumules
+2026-11-30 20:00:21,635 INFO www.castorama.fr termine : 3 pages, 38 nouveaux avis
+2026-11-30 20:00:21,762 INFO www.cocolis.fr : reprise depuis 2026-11-08
+2026-11-30 20:00:21,762 INFO ====== WebDriver manager ======
+2026-11-30 20:00:22,424 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:00:33,327 INFO www.cocolis.fr note toutes page 1 : 20 ajouts cumules
+2026-11-30 20:00:36,328 INFO ====== WebDriver manager ======
+2026-11-30 20:00:37,327 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:00:48,204 INFO www.cocolis.fr note toutes page 2 : 40 ajouts cumules
+2026-11-30 20:00:51,205 INFO ====== WebDriver manager ======
+2026-11-30 20:00:51,937 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:01:03,020 INFO www.cocolis.fr note toutes page 3 : 41 ajouts cumules
+2026-11-30 20:01:03,123 INFO www.cocolis.fr termine : 3 pages, 41 nouveaux avis
+2026-11-30 20:01:03,278 INFO www.colisexpat.com : reprise depuis 2026-11-08
+2026-11-30 20:01:03,279 INFO ====== WebDriver manager ======
+2026-11-30 20:01:03,975 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:01:15,199 INFO www.colisexpat.com note toutes page 1 : 20 ajouts cumules
+2026-11-30 20:01:18,200 INFO ====== WebDriver manager ======
+2026-11-30 20:01:18,884 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:01:29,462 INFO www.colisexpat.com note toutes page 2 : 40 ajouts cumules
+2026-11-30 20:01:32,464 INFO ====== WebDriver manager ======
+2026-11-30 20:01:33,135 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:01:43,779 INFO www.colisexpat.com note toutes page 3 : 60 ajouts cumules
+2026-11-30 20:01:46,780 INFO ====== WebDriver manager ======
+2026-11-30 20:01:47,455 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:01:57,881 INFO www.colisexpat.com note toutes page 4 : 61 ajouts cumules
+2026-11-30 20:01:58,028 INFO www.colisexpat.com termine : 4 pages, 61 nouveaux avis
+2026-11-30 20:01:58,133 INFO www.conforama.fr : reprise depuis 2026-11-08
+2026-11-30 20:01:58,134 INFO ====== WebDriver manager ======
+2026-11-30 20:01:58,807 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:02:09,535 INFO www.conforama.fr note toutes page 1 : 20 ajouts cumules
+2026-11-30 20:02:12,536 INFO ====== WebDriver manager ======
+2026-11-30 20:02:13,202 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:02:22,363 INFO www.conforama.fr note toutes page 2 : 40 ajouts cumules
+2026-11-30 20:02:25,364 INFO ====== WebDriver manager ======
+2026-11-30 20:02:26,040 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:02:36,273 INFO www.conforama.fr note toutes page 3 : 60 ajouts cumules
+2026-11-30 20:02:39,275 INFO ====== WebDriver manager ======
+2026-11-30 20:02:39,958 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:02:50,662 INFO www.conforama.fr note toutes page 4 : 80 ajouts cumules
+2026-11-30 20:02:53,663 INFO ====== WebDriver manager ======
+2026-11-30 20:02:54,328 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:03:03,761 INFO www.conforama.fr note toutes page 5 : 100 ajouts cumules
+2026-11-30 20:03:06,763 INFO ====== WebDriver manager ======
+2026-11-30 20:03:07,429 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:03:19,272 INFO www.conforama.fr note toutes page 6 : 120 ajouts cumules
+2026-11-30 20:03:22,274 INFO ====== WebDriver manager ======
+2026-11-30 20:03:22,942 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:03:34,760 INFO www.conforama.fr note toutes page 7 : 137 ajouts cumules
+2026-11-30 20:03:37,761 INFO ====== WebDriver manager ======
+2026-11-30 20:03:38,494 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:03:48,814 INFO www.conforama.fr note toutes page 8 : 137 ajouts cumules
+2026-11-30 20:03:48,945 INFO www.conforama.fr termine : 8 pages, 137 nouveaux avis
+2026-11-30 20:03:49,135 INFO www.darty.com : reprise depuis 2026-11-08
+2026-11-30 20:03:49,137 INFO ====== WebDriver manager ======
+2026-11-30 20:03:49,827 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:04:00,840 INFO www.darty.com note toutes page 1 : 20 ajouts cumules
+2026-11-30 20:04:03,842 INFO ====== WebDriver manager ======
+2026-11-30 20:04:04,505 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:04:14,919 INFO www.darty.com note toutes page 2 : 40 ajouts cumules
+2026-11-30 20:04:17,921 INFO ====== WebDriver manager ======
+2026-11-30 20:04:18,636 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:04:28,857 INFO www.darty.com note toutes page 3 : 60 ajouts cumules
+2026-11-30 20:04:31,858 INFO ====== WebDriver manager ======
+2026-11-30 20:04:32,532 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:04:41,869 INFO www.darty.com note toutes page 4 : 80 ajouts cumules
+2026-11-30 20:04:44,871 INFO ====== WebDriver manager ======
+2026-11-30 20:04:45,534 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:04:55,794 INFO www.darty.com note toutes page 5 : 100 ajouts cumules
+2026-11-30 20:04:58,796 INFO ====== WebDriver manager ======
+2026-11-30 20:04:59,637 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:05:10,396 INFO www.darty.com note toutes page 6 : 120 ajouts cumules
+2026-11-30 20:05:13,397 INFO ====== WebDriver manager ======
+2026-11-30 20:05:14,069 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:05:24,166 INFO www.darty.com note toutes page 7 : 140 ajouts cumules
+2026-11-30 20:05:27,168 INFO ====== WebDriver manager ======
+2026-11-30 20:05:27,900 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:05:38,875 INFO www.darty.com note toutes page 8 : 160 ajouts cumules
+2026-11-30 20:05:41,876 INFO ====== WebDriver manager ======
+2026-11-30 20:05:42,538 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:05:54,183 INFO www.darty.com note toutes page 9 : 180 ajouts cumules
+2026-11-30 20:05:57,185 INFO ====== WebDriver manager ======
+2026-11-30 20:05:57,851 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:06:10,272 INFO www.darty.com note toutes page 10 : 200 ajouts cumules
+2026-11-30 20:06:13,273 INFO ====== WebDriver manager ======
+2026-11-30 20:06:13,971 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:06:24,321 ERROR www.darty.com incomplet ; date de collecte inchangee
+Traceback (most recent call last):
+  File "C:\Users\wsham\Documents\FirmFactor\tmp\collecte_incrementale_api.py", line 60, in main
+    if datetime.now(timezone.utc).date() != today:
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wsham\Documents\FirmFactor\scripts\scrape_trustpilot_massif.py", line 337, in fetch_html
+    raise ValueError(f"Redirection inattendue : {driver.current_url}")
+ValueError: Redirection inattendue : https://fr.trustpilot.com/users/connect?redirect=%2Freview%2Fwww.darty.com%3Fdate%3Dlast6months%26page%3D11%26sort%3Drecency
+2026-11-30 20:06:24,493 INFO www.decathlon.fr : reprise depuis 2026-11-08
+2026-11-30 20:06:24,494 INFO ====== WebDriver manager ======
+2026-11-30 20:06:25,168 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:06:36,939 INFO www.decathlon.fr note toutes page 1 : 20 ajouts cumules
+2026-11-30 20:06:39,942 INFO ====== WebDriver manager ======
+2026-11-30 20:06:40,977 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:06:52,087 INFO www.decathlon.fr note toutes page 2 : 38 ajouts cumules
+2026-11-30 20:06:55,089 INFO ====== WebDriver manager ======
+2026-11-30 20:06:55,756 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:07:06,447 INFO www.decathlon.fr note toutes page 3 : 38 ajouts cumules
+2026-11-30 20:07:06,578 INFO www.decathlon.fr termine : 3 pages, 38 nouveaux avis
+2026-11-30 20:07:06,711 INFO www.dhl.com : reprise depuis 2026-11-08
+2026-11-30 20:07:06,711 INFO ====== WebDriver manager ======
+2026-11-30 20:07:07,394 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:07:17,730 INFO www.dhl.com note toutes page 1 : 20 ajouts cumules
+2026-11-30 20:07:20,731 INFO ====== WebDriver manager ======
+2026-11-30 20:07:21,419 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:07:32,125 INFO www.dhl.com note toutes page 2 : 40 ajouts cumules
+2026-11-30 20:07:35,126 INFO ====== WebDriver manager ======
+2026-11-30 20:07:35,818 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:07:47,062 INFO www.dhl.com note toutes page 3 : 40 ajouts cumules
+2026-11-30 20:07:47,196 INFO www.dhl.com termine : 3 pages, 40 nouveaux avis
+2026-11-30 20:07:47,320 INFO www.e-leclerc.com : reprise depuis 2026-11-08
+2026-11-30 20:07:47,321 INFO ====== WebDriver manager ======
+2026-11-30 20:07:47,998 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:07:59,569 INFO www.e-leclerc.com note toutes page 1 : 20 ajouts cumules
+2026-11-30 20:08:02,570 INFO ====== WebDriver manager ======
+2026-11-30 20:08:03,458 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:08:13,447 INFO www.e-leclerc.com note toutes page 2 : 40 ajouts cumules
+2026-11-30 20:08:16,449 INFO ====== WebDriver manager ======
+2026-11-30 20:08:17,145 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:08:28,528 INFO www.e-leclerc.com note toutes page 3 : 60 ajouts cumules
+2026-11-30 20:08:31,530 INFO ====== WebDriver manager ======
+2026-11-30 20:08:32,210 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:08:43,991 INFO www.e-leclerc.com note toutes page 4 : 80 ajouts cumules
+2026-11-30 20:08:46,993 INFO ====== WebDriver manager ======
+2026-11-30 20:08:47,674 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:08:57,811 INFO www.e-leclerc.com note toutes page 5 : 100 ajouts cumules
+2026-11-30 20:09:00,812 INFO ====== WebDriver manager ======
+2026-11-30 20:09:01,514 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:09:11,468 INFO www.e-leclerc.com note toutes page 6 : 111 ajouts cumules
+2026-11-30 20:09:11,591 INFO www.e-leclerc.com termine : 6 pages, 111 nouveaux avis
+2026-11-30 20:09:11,891 INFO www.easyjet.com : reprise depuis 2026-11-08
+2026-11-30 20:09:11,891 INFO ====== WebDriver manager ======
+2026-11-30 20:09:12,595 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:09:24,350 INFO www.easyjet.com note toutes page 1 : 20 ajouts cumules
+2026-11-30 20:09:27,363 INFO ====== WebDriver manager ======
+2026-11-30 20:09:28,216 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:09:38,210 INFO www.easyjet.com note toutes page 2 : 40 ajouts cumules
+2026-11-30 20:09:41,212 INFO ====== WebDriver manager ======
+2026-11-30 20:09:41,873 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:09:51,782 INFO www.easyjet.com note toutes page 3 : 60 ajouts cumules
+2026-11-30 20:09:54,784 INFO ====== WebDriver manager ======
+2026-11-30 20:09:55,451 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:10:06,642 INFO www.easyjet.com note toutes page 4 : 60 ajouts cumules
+2026-11-30 20:10:06,762 INFO www.easyjet.com termine : 4 pages, 60 nouveaux avis
+2026-11-30 20:10:06,880 INFO www.edreams.com : reprise depuis 2026-11-08
+2026-11-30 20:10:06,881 INFO ====== WebDriver manager ======
+2026-11-30 20:10:07,563 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:10:17,003 INFO www.edreams.com note toutes page 1 : 20 ajouts cumules
+2026-11-30 20:10:20,005 INFO ====== WebDriver manager ======
+2026-11-30 20:10:20,679 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:10:31,983 INFO www.edreams.com note toutes page 2 : 40 ajouts cumules
+2026-11-30 20:10:34,985 INFO ====== WebDriver manager ======
+2026-11-30 20:10:35,649 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:10:46,084 INFO www.edreams.com note toutes page 3 : 60 ajouts cumules
+2026-11-30 20:10:49,086 INFO ====== WebDriver manager ======
+2026-11-30 20:10:49,778 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:10:59,155 INFO www.edreams.com note toutes page 4 : 80 ajouts cumules
+2026-11-30 20:11:02,156 INFO ====== WebDriver manager ======
+2026-11-30 20:11:02,846 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:11:13,247 INFO www.edreams.com note toutes page 5 : 100 ajouts cumules
+2026-11-30 20:11:16,248 INFO ====== WebDriver manager ======
+2026-11-30 20:11:16,940 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:11:27,422 INFO www.edreams.com note toutes page 6 : 120 ajouts cumules
+2026-11-30 20:11:30,423 INFO ====== WebDriver manager ======
+2026-11-30 20:11:31,121 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:11:42,285 INFO www.edreams.com note toutes page 7 : 140 ajouts cumules
+2026-11-30 20:11:45,286 INFO ====== WebDriver manager ======
+2026-11-30 20:11:46,005 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:11:57,255 INFO www.edreams.com note toutes page 8 : 160 ajouts cumules
+2026-11-30 20:12:00,256 INFO ====== WebDriver manager ======
+2026-11-30 20:12:00,954 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:12:11,724 INFO www.edreams.com note toutes page 9 : 180 ajouts cumules
+2026-11-30 20:12:14,726 INFO ====== WebDriver manager ======
+2026-11-30 20:12:15,376 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:12:25,031 INFO www.edreams.com note toutes page 10 : 200 ajouts cumules
+2026-11-30 20:12:28,032 INFO ====== WebDriver manager ======
+2026-11-30 20:12:28,703 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:12:39,014 ERROR www.edreams.com incomplet ; date de collecte inchangee
+Traceback (most recent call last):
+  File "C:\Users\wsham\Documents\FirmFactor\tmp\collecte_incrementale_api.py", line 60, in main
+    if datetime.now(timezone.utc).date() != today:
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wsham\Documents\FirmFactor\scripts\scrape_trustpilot_massif.py", line 337, in fetch_html
+    raise ValueError(f"Redirection inattendue : {driver.current_url}")
+ValueError: Redirection inattendue : https://fr.trustpilot.com/users/connect?redirect=%2Freview%2Fwww.edreams.com%3Fdate%3Dlast6months%26page%3D11%26sort%3Drecency
+2026-11-30 20:12:39,159 INFO www.expedia.fr : reprise depuis 2026-11-08
+2026-11-30 20:12:39,160 INFO ====== WebDriver manager ======
+2026-11-30 20:12:39,853 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:12:49,310 INFO www.expedia.fr note toutes page 1 : 20 ajouts cumules
+2026-11-30 20:12:52,312 INFO ====== WebDriver manager ======
+2026-11-30 20:12:52,979 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:13:03,328 INFO www.expedia.fr note toutes page 2 : 40 ajouts cumules
+2026-11-30 20:13:06,330 INFO ====== WebDriver manager ======
+2026-11-30 20:13:07,001 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:13:18,280 INFO www.expedia.fr note toutes page 3 : 60 ajouts cumules
+2026-11-30 20:13:21,281 INFO ====== WebDriver manager ======
+2026-11-30 20:13:22,038 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:13:33,426 INFO www.expedia.fr note toutes page 4 : 80 ajouts cumules
+2026-11-30 20:13:36,427 INFO ====== WebDriver manager ======
+2026-11-30 20:13:37,104 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:13:47,568 INFO www.expedia.fr note toutes page 5 : 100 ajouts cumules
+2026-11-30 20:13:50,570 INFO ====== WebDriver manager ======
+2026-11-30 20:13:51,308 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:14:02,635 INFO www.expedia.fr note toutes page 6 : 120 ajouts cumules
+2026-11-30 20:14:05,637 INFO ====== WebDriver manager ======
+2026-11-30 20:14:06,323 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:14:16,736 INFO www.expedia.fr note toutes page 7 : 140 ajouts cumules
+2026-11-30 20:14:19,737 INFO ====== WebDriver manager ======
+2026-11-30 20:14:20,419 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:14:31,173 INFO www.expedia.fr note toutes page 8 : 160 ajouts cumules
+2026-11-30 20:14:34,174 INFO ====== WebDriver manager ======
+2026-11-30 20:14:34,855 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:14:44,568 INFO www.expedia.fr note toutes page 9 : 180 ajouts cumules
+2026-11-30 20:14:47,570 INFO ====== WebDriver manager ======
+2026-11-30 20:14:48,248 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:14:58,356 INFO www.expedia.fr note toutes page 10 : 200 ajouts cumules
+2026-11-30 20:15:01,358 INFO ====== WebDriver manager ======
+2026-11-30 20:15:02,728 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:15:14,005 ERROR www.expedia.fr incomplet ; date de collecte inchangee
+Traceback (most recent call last):
+  File "C:\Users\wsham\Documents\FirmFactor\tmp\collecte_incrementale_api.py", line 60, in main
+    if datetime.now(timezone.utc).date() != today:
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wsham\Documents\FirmFactor\scripts\scrape_trustpilot_massif.py", line 337, in fetch_html
+    raise ValueError(f"Redirection inattendue : {driver.current_url}")
+ValueError: Redirection inattendue : https://fr.trustpilot.com/users/connect?redirect=%2Freview%2Fwww.expedia.fr%3Fdate%3Dlast6months%26page%3D11%26sort%3Drecency
+2026-11-30 20:15:14,365 INFO www.fedex.com : reprise depuis 2026-11-08
+2026-11-30 20:15:14,366 INFO ====== WebDriver manager ======
+2026-11-30 20:15:15,072 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:15:24,317 INFO www.fedex.com note toutes page 1 : 20 ajouts cumules
+2026-11-30 20:15:27,319 INFO ====== WebDriver manager ======
+2026-11-30 20:15:28,017 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:15:39,545 INFO www.fedex.com note toutes page 2 : 40 ajouts cumules
+2026-11-30 20:15:42,553 INFO ====== WebDriver manager ======
+2026-11-30 20:15:43,282 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:15:53,077 INFO www.fedex.com note toutes page 3 : 60 ajouts cumules
+2026-11-30 20:15:56,078 INFO ====== WebDriver manager ======
+2026-11-30 20:15:56,752 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:16:07,573 INFO www.fedex.com note toutes page 4 : 76 ajouts cumules
+2026-11-30 20:16:10,575 INFO ====== WebDriver manager ======
+2026-11-30 20:16:11,262 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:16:20,429 INFO www.fedex.com note toutes page 5 : 76 ajouts cumules
+2026-11-30 20:16:20,556 INFO www.fedex.com termine : 5 pages, 76 nouveaux avis
+2026-11-30 20:16:20,663 INFO www.hotels.com : reprise depuis 2026-11-07
+2026-11-30 20:16:20,664 INFO ====== WebDriver manager ======
+2026-11-30 20:16:21,335 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:16:33,279 INFO www.hotels.com note toutes page 1 : 10 ajouts cumules
+2026-11-30 20:16:33,403 INFO www.hotels.com termine : 1 pages, 10 nouveaux avis
+2026-11-30 20:16:33,580 INFO www.laposte.fr : reprise depuis 2026-11-08
+2026-11-30 20:16:33,581 INFO ====== WebDriver manager ======
+2026-11-30 20:16:34,256 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:16:44,995 INFO www.laposte.fr note toutes page 1 : 20 ajouts cumules
+2026-11-30 20:16:47,997 INFO ====== WebDriver manager ======
+2026-11-30 20:16:48,660 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:16:57,910 INFO www.laposte.fr note toutes page 2 : 40 ajouts cumules
+2026-11-30 20:17:00,911 INFO ====== WebDriver manager ======
+2026-11-30 20:17:01,648 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:17:10,896 INFO www.laposte.fr note toutes page 3 : 60 ajouts cumules
+2026-11-30 20:17:13,897 INFO ====== WebDriver manager ======
+2026-11-30 20:17:14,575 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:17:26,740 INFO www.laposte.fr note toutes page 4 : 80 ajouts cumules
+2026-11-30 20:17:29,992 INFO ====== WebDriver manager ======
+2026-11-30 20:17:30,681 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:17:41,308 INFO www.laposte.fr note toutes page 5 : 100 ajouts cumules
+2026-11-30 20:17:44,310 INFO ====== WebDriver manager ======
+2026-11-30 20:17:45,037 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:17:56,065 INFO www.laposte.fr note toutes page 6 : 120 ajouts cumules
+2026-11-30 20:17:59,067 INFO ====== WebDriver manager ======
+2026-11-30 20:17:59,764 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:18:09,945 INFO www.laposte.fr note toutes page 7 : 140 ajouts cumules
+2026-11-30 20:18:12,947 INFO ====== WebDriver manager ======
+2026-11-30 20:18:13,612 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:18:24,216 INFO www.laposte.fr note toutes page 8 : 160 ajouts cumules
+2026-11-30 20:18:27,217 INFO ====== WebDriver manager ======
+2026-11-30 20:18:27,909 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:18:38,160 INFO www.laposte.fr note toutes page 9 : 180 ajouts cumules
+2026-11-30 20:18:41,162 INFO ====== WebDriver manager ======
+2026-11-30 20:18:41,868 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:18:53,664 INFO www.laposte.fr note toutes page 10 : 200 ajouts cumules
+2026-11-30 20:18:56,665 INFO ====== WebDriver manager ======
+2026-11-30 20:18:57,344 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:19:07,169 ERROR www.laposte.fr incomplet ; date de collecte inchangee
+Traceback (most recent call last):
+  File "C:\Users\wsham\Documents\FirmFactor\tmp\collecte_incrementale_api.py", line 60, in main
+    if datetime.now(timezone.utc).date() != today:
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wsham\Documents\FirmFactor\scripts\scrape_trustpilot_massif.py", line 337, in fetch_html
+    raise ValueError(f"Redirection inattendue : {driver.current_url}")
+ValueError: Redirection inattendue : https://fr.trustpilot.com/users/connect?redirect=%2Freview%2Fwww.laposte.fr%3Fdate%3Dlast6months%26page%3D11%26sort%3Drecency
+2026-11-30 20:19:07,323 INFO www.leroymerlin.fr : reprise depuis 2026-11-08
+2026-11-30 20:19:07,324 INFO ====== WebDriver manager ======
+2026-11-30 20:19:08,023 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:19:19,015 INFO www.leroymerlin.fr note toutes page 1 : 20 ajouts cumules
+2026-11-30 20:19:22,017 INFO ====== WebDriver manager ======
+2026-11-30 20:19:22,682 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:19:35,351 INFO www.leroymerlin.fr note toutes page 2 : 40 ajouts cumules
+2026-11-30 20:19:38,352 INFO ====== WebDriver manager ======
+2026-11-30 20:19:39,030 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:19:50,652 INFO www.leroymerlin.fr note toutes page 3 : 60 ajouts cumules
+2026-11-30 20:19:53,653 INFO ====== WebDriver manager ======
+2026-11-30 20:19:54,330 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:20:03,702 INFO www.leroymerlin.fr note toutes page 4 : 78 ajouts cumules
+2026-11-30 20:20:06,703 INFO ====== WebDriver manager ======
+2026-11-30 20:20:07,422 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:20:17,742 INFO www.leroymerlin.fr note toutes page 5 : 78 ajouts cumules
+2026-11-30 20:20:18,016 INFO www.leroymerlin.fr termine : 5 pages, 78 nouveaux avis
+2026-11-30 20:20:18,143 INFO www.norauto.fr : reprise depuis 2026-11-08
+2026-11-30 20:20:18,144 INFO ====== WebDriver manager ======
+2026-11-30 20:20:18,826 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:20:28,922 INFO www.norauto.fr note toutes page 1 : 20 ajouts cumules
+2026-11-30 20:20:31,923 INFO ====== WebDriver manager ======
+2026-11-30 20:20:32,609 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:20:42,868 INFO www.norauto.fr note toutes page 2 : 40 ajouts cumules
+2026-11-30 20:20:45,869 INFO ====== WebDriver manager ======
+2026-11-30 20:20:46,537 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:20:57,649 INFO www.norauto.fr note toutes page 3 : 60 ajouts cumules
+2026-11-30 20:21:00,651 INFO ====== WebDriver manager ======
+2026-11-30 20:21:01,322 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:21:10,681 INFO www.norauto.fr note toutes page 4 : 69 ajouts cumules
+2026-11-30 20:21:10,802 INFO www.norauto.fr termine : 4 pages, 69 nouveaux avis
+2026-11-30 20:21:10,935 INFO www.packlink.com : reprise depuis 2026-11-05
+2026-11-30 20:21:10,936 INFO ====== WebDriver manager ======
+2026-11-30 20:21:11,627 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:21:22,521 INFO www.packlink.com note toutes page 1 : 16 ajouts cumules
+2026-11-30 20:21:22,649 INFO www.packlink.com termine : 1 pages, 16 nouveaux avis
+2026-11-30 20:21:22,804 INFO www.relaiscolis.com : reprise depuis 2026-11-06
+2026-11-30 20:21:22,805 INFO ====== WebDriver manager ======
+2026-11-30 20:21:23,513 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:21:33,149 INFO www.relaiscolis.com note toutes page 1 : 2 ajouts cumules
+2026-11-30 20:21:35,472 INFO www.relaiscolis.com termine : 1 pages, 2 nouveaux avis
+2026-11-30 20:21:36,609 INFO www.ryanair.com : reprise depuis 2026-11-08
+2026-11-30 20:21:36,610 INFO ====== WebDriver manager ======
+2026-11-30 20:21:37,290 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:21:49,564 INFO www.ryanair.com note toutes page 1 : 20 ajouts cumules
+2026-11-30 20:21:52,565 INFO ====== WebDriver manager ======
+2026-11-30 20:21:53,275 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:22:04,183 INFO www.ryanair.com note toutes page 2 : 25 ajouts cumules
+2026-11-30 20:22:04,311 INFO www.ryanair.com termine : 2 pages, 25 nouveaux avis
+2026-11-30 20:22:04,444 INFO www.sendcloud.com : reprise depuis 2026-11-06
+2026-11-30 20:22:04,445 INFO ====== WebDriver manager ======
+2026-11-30 20:22:05,138 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:22:16,709 INFO www.sendcloud.com note toutes page 1 : 8 ajouts cumules
+2026-11-30 20:22:16,844 INFO www.sendcloud.com termine : 1 pages, 8 nouveaux avis
+2026-11-30 20:22:16,988 INFO www.shiply.com : reprise depuis 2026-11-05
+2026-11-30 20:22:16,989 INFO ====== WebDriver manager ======
+2026-11-30 20:22:17,643 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:22:27,895 INFO www.shiply.com note toutes page 1 : 10 ajouts cumules
+2026-11-30 20:22:28,052 INFO www.shiply.com termine : 1 pages, 10 nouveaux avis
+2026-11-30 20:22:28,180 INFO www.thetrainline.com : reprise depuis 2026-11-08
+2026-11-30 20:22:28,181 INFO ====== WebDriver manager ======
+2026-11-30 20:22:28,841 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:22:39,006 INFO www.thetrainline.com note toutes page 1 : 20 ajouts cumules
+2026-11-30 20:22:42,007 INFO ====== WebDriver manager ======
+2026-11-30 20:22:42,688 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:22:52,962 INFO www.thetrainline.com note toutes page 2 : 40 ajouts cumules
+2026-11-30 20:22:55,963 INFO ====== WebDriver manager ======
+2026-11-30 20:22:56,646 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:23:07,525 INFO www.thetrainline.com note toutes page 3 : 60 ajouts cumules
+2026-11-30 20:23:10,526 INFO ====== WebDriver manager ======
+2026-11-30 20:23:11,216 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:23:21,706 INFO www.thetrainline.com note toutes page 4 : 67 ajouts cumules
+2026-11-30 20:23:21,854 INFO www.thetrainline.com termine : 4 pages, 67 nouveaux avis
+2026-11-30 20:23:22,014 INFO www.transavia.com : reprise depuis 2026-11-08
+2026-11-30 20:23:22,015 INFO ====== WebDriver manager ======
+2026-11-30 20:23:22,694 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:23:33,810 INFO www.transavia.com note toutes page 1 : 20 ajouts cumules
+2026-11-30 20:23:36,812 INFO ====== WebDriver manager ======
+2026-11-30 20:23:37,490 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:23:46,818 INFO www.transavia.com note toutes page 2 : 40 ajouts cumules
+2026-11-30 20:23:49,819 INFO ====== WebDriver manager ======
+2026-11-30 20:23:50,543 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:24:03,580 INFO www.transavia.com note toutes page 3 : 60 ajouts cumules
+2026-11-30 20:24:06,583 INFO ====== WebDriver manager ======
+2026-11-30 20:24:07,276 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:24:18,847 INFO www.transavia.com note toutes page 4 : 80 ajouts cumules
+2026-11-30 20:24:21,848 INFO ====== WebDriver manager ======
+2026-11-30 20:24:22,535 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:24:33,498 INFO www.transavia.com note toutes page 5 : 100 ajouts cumules
+2026-11-30 20:24:36,499 INFO ====== WebDriver manager ======
+2026-11-30 20:24:37,171 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:24:48,117 INFO www.transavia.com note toutes page 6 : 120 ajouts cumules
+2026-11-30 20:24:51,119 INFO ====== WebDriver manager ======
+2026-11-30 20:24:51,789 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:25:02,985 INFO www.transavia.com note toutes page 7 : 136 ajouts cumules
+2026-11-30 20:25:05,986 INFO ====== WebDriver manager ======
+2026-11-30 20:25:06,678 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:25:18,181 INFO www.transavia.com note toutes page 8 : 136 ajouts cumules
+2026-11-30 20:25:18,309 INFO www.transavia.com termine : 8 pages, 136 nouveaux avis
+2026-11-30 20:25:18,421 INFO www.tui.fr : reprise depuis 2026-11-08
+2026-11-30 20:25:18,422 INFO ====== WebDriver manager ======
+2026-11-30 20:25:19,151 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:25:29,269 INFO www.tui.fr note toutes page 1 : 20 ajouts cumules
+2026-11-30 20:25:32,270 INFO ====== WebDriver manager ======
+2026-11-30 20:25:32,967 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:25:42,648 INFO www.tui.fr note toutes page 2 : 40 ajouts cumules
+2026-11-30 20:25:45,650 INFO ====== WebDriver manager ======
+2026-11-30 20:25:46,497 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:25:55,872 INFO www.tui.fr note toutes page 3 : 60 ajouts cumules
+2026-11-30 20:25:58,873 INFO ====== WebDriver manager ======
+2026-11-30 20:25:59,554 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:26:10,667 INFO www.tui.fr note toutes page 4 : 80 ajouts cumules
+2026-11-30 20:26:13,669 INFO ====== WebDriver manager ======
+2026-11-30 20:26:14,476 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:26:23,748 INFO www.tui.fr note toutes page 5 : 97 ajouts cumules
+2026-11-30 20:26:26,749 INFO ====== WebDriver manager ======
+2026-11-30 20:26:27,505 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:26:39,168 INFO www.tui.fr note toutes page 6 : 97 ajouts cumules
+2026-11-30 20:26:39,484 INFO www.tui.fr termine : 6 pages, 97 nouveaux avis
+2026-11-30 20:26:39,608 INFO www.ups.com : reprise depuis 2026-11-08
+2026-11-30 20:26:39,609 INFO ====== WebDriver manager ======
+2026-11-30 20:26:40,310 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:26:50,881 INFO www.ups.com note toutes page 1 : 20 ajouts cumules
+2026-11-30 20:26:53,883 INFO ====== WebDriver manager ======
+2026-11-30 20:26:54,636 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:27:05,938 INFO www.ups.com note toutes page 2 : 40 ajouts cumules
+2026-11-30 20:27:08,939 INFO ====== WebDriver manager ======
+2026-11-30 20:27:09,633 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:27:21,606 INFO www.ups.com note toutes page 3 : 60 ajouts cumules
+2026-11-30 20:27:24,607 INFO ====== WebDriver manager ======
+2026-11-30 20:27:25,296 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:27:35,791 INFO www.ups.com note toutes page 4 : 80 ajouts cumules
+2026-11-30 20:27:38,793 INFO ====== WebDriver manager ======
+2026-11-30 20:27:39,457 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:27:51,140 INFO www.ups.com note toutes page 5 : 100 ajouts cumules
+2026-11-30 20:27:54,142 INFO ====== WebDriver manager ======
+2026-11-30 20:27:54,820 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:28:05,712 INFO www.ups.com note toutes page 6 : 120 ajouts cumules
+2026-11-30 20:28:08,714 INFO ====== WebDriver manager ======
+2026-11-30 20:28:09,412 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:28:21,662 INFO www.ups.com note toutes page 7 : 122 ajouts cumules
+2026-11-30 20:28:21,777 INFO www.ups.com termine : 7 pages, 122 nouveaux avis
+2026-11-30 20:28:21,907 INFO www.veepee.fr : reprise depuis 2026-11-08
+2026-11-30 20:28:21,907 INFO ====== WebDriver manager ======
+2026-11-30 20:28:22,589 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:28:34,071 INFO www.veepee.fr note toutes page 1 : 20 ajouts cumules
+2026-11-30 20:28:37,072 INFO ====== WebDriver manager ======
+2026-11-30 20:28:37,761 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:28:49,020 INFO www.veepee.fr note toutes page 2 : 40 ajouts cumules
+2026-11-30 20:28:52,021 INFO ====== WebDriver manager ======
+2026-11-30 20:28:52,713 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:29:04,250 INFO www.veepee.fr note toutes page 3 : 60 ajouts cumules
+2026-11-30 20:29:07,251 INFO ====== WebDriver manager ======
+2026-11-30 20:29:07,912 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:29:17,890 INFO www.veepee.fr note toutes page 4 : 80 ajouts cumules
+2026-11-30 20:29:20,891 INFO ====== WebDriver manager ======
+2026-11-30 20:29:21,560 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:29:33,020 INFO www.veepee.fr note toutes page 5 : 100 ajouts cumules
+2026-11-30 20:29:36,021 INFO ====== WebDriver manager ======
+2026-11-30 20:29:36,772 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:29:47,517 INFO www.veepee.fr note toutes page 6 : 120 ajouts cumules
+2026-11-30 20:29:50,519 INFO ====== WebDriver manager ======
+2026-11-30 20:29:51,212 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:30:02,007 INFO www.veepee.fr note toutes page 7 : 140 ajouts cumules
+2026-11-30 20:30:05,009 INFO ====== WebDriver manager ======
+2026-11-30 20:30:05,676 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:30:16,061 INFO www.veepee.fr note toutes page 8 : 160 ajouts cumules
+2026-11-30 20:30:19,062 INFO ====== WebDriver manager ======
+2026-11-30 20:30:19,731 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:30:31,276 INFO www.veepee.fr note toutes page 9 : 180 ajouts cumules
+2026-11-30 20:30:34,278 INFO ====== WebDriver manager ======
+2026-11-30 20:30:34,970 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:30:44,476 INFO www.veepee.fr note toutes page 10 : 200 ajouts cumules
+2026-11-30 20:30:47,477 INFO ====== WebDriver manager ======
+2026-11-30 20:30:48,292 INFO Driver [C:\Users\wsham\.wdm\drivers\chromedriver\win64\158.0.8127.88\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-11-30 20:30:58,833 ERROR www.veepee.fr incomplet ; date de collecte inchangee
+Traceback (most recent call last):
+  File "C:\Users\wsham\Documents\FirmFactor\tmp\collecte_incrementale_api.py", line 60, in main
+    if datetime.now(timezone.utc).date() != today:
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wsham\Documents\FirmFactor\scripts\scrape_trustpilot_massif.py", line 337, in fetch_html
+    raise ValueError(f"Redirection inattendue : {driver.current_url}")
+ValueError: Redirection inattendue : https://fr.trustpilot.com/users/connect?redirect=%2Freview%2Fwww.veepee.fr%3Fdate%3Dlast6months%26page%3D11%26sort%3Drecency
+2026-11-30 20:31:13,864 ERROR www.zalando.fr incomplet ; date de collecte inchangee
+Traceback (most recent call last):
+  File "C:\Users\wsham\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 1331, in do_open
+    h.request(req.get_method(), req.selector, req.data, headers,
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+              encode_chunked=req.has_header('Transfer-encoding'))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wsham\AppData\Local\Programs\Python\Python313\Lib\http\client.py", line 1386, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wsham\AppData\Local\Programs\Python\Python313\Lib\http\client.py", line 1432, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wsham\AppData\Local\Programs\Python\Python313\Lib\http\client.py", line 1381, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wsham\AppData\Local\Programs\Python\Python313\Lib\http\client.py", line 1141, in _send_output
+    self.send(msg)
+    ~~~~~~~~~^^^^^
+  File "C:\Users\wsham\AppData\Local\Programs\Python\Python313\Lib\http\client.py", line 1085, in send
+    self.connect()
+    ~~~~~~~~~~~~^^
+  File "C:\Users\wsham\AppData\Local\Programs\Python\Python313\Lib\http\client.py", line 1527, in connect
+    self.sock = self._context.wrap_socket(self.sock,
+                ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+                                          server_hostname=server_hostname)
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wsham\AppData\Local\Programs\Python\Python313\Lib\ssl.py", line 469, in wrap_socket
+    return self.sslsocket_class._create(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sock=sock,
+        ^^^^^^^^^^
+    ...<5 lines>...
+        session=session
+        ^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\wsham\AppData\Local\Programs\Python\Python313\Lib\ssl.py", line 1087, in _create
+    self.do_handshake()
+    ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\wsham\AppData\Local\Programs\Python\Python313\Lib\ssl.py", line 1383, in do_handshake
+    self._sslobj.do_handshake()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+ssl.SSLEOFError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\wsham\Documents\FirmFactor\tmp\collecte_incrementale_api.py", line 50, in main
+    latest = api('avis', {'select': 'date_publication', 'entreprise_id': f"eq.{company['id']}", 'date_publication': 'not.is.null', 'order': 'date_publication.desc', 'limit': 1})
+  File "C:\Users\wsham\Documents\FirmFactor\tmp\collecte_incrementale_api.py", line 34, in api
+    with urlopen(req, timeout=45) as response:
+         ~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\wsham\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 189, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wsham\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 489, in open
+    response = self._open(req, data)
+  File "C:\Users\wsham\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 506, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+                              '_open', req)
+  File "C:\Users\wsham\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 466, in _call_chain
+    result = func(*args)
+  File "C:\Users\wsham\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 1379, in https_open
+    return self.do_open(http.client.HTTPSConnection, req,
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                        context=self._context)
+                        ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wsham\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 1334, in do_open
+    raise URLError(err)
+urllib.error.URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)>
+2026-11-30 20:31:13,969 INFO Termine : 60 entreprises, 7439 nouveaux avis, 16 echecs
