@@ -13,6 +13,20 @@ Le dashboard lit `DATABASE_URL` depuis `.env` et se connecte à PostgreSQL Supab
 
 Si Supabase n’est pas encore accessible, l’application utilise automatiquement le dernier fichier local `data/**/avis_6mois.csv` trouvé, quand il existe.
 
+## Déployer sur Streamlit Community Cloud
+
+1. Ouvrir [share.streamlit.io](https://share.streamlit.io) et se connecter avec GitHub.
+2. Cliquer sur **New app** et sélectionner le dépôt `Warren27026/FirmFactor`, la branche `main` et le fichier `dashboard/streamlit_app.py`.
+3. Dans **Advanced settings → Secrets**, ajouter :
+
+```toml
+DATABASE_URL = "postgresql://postgres.[PROJECT-REF]:[MOT-DE-PASSE]@[POOLER-HOST]:6543/postgres?sslmode=require"
+```
+
+Utiliser la chaîne **Session pooler** fournie par Supabase, en remplaçant les valeurs entre crochets. Ne jamais copier le fichier `.env` dans Streamlit Cloud ni dans GitHub.
+
+L’application accepte `DATABASE_URL` depuis les secrets Streamlit en ligne et depuis `.env` en local.
+
 ## Écrans
 
 - indicateurs globaux : entreprises, avis, note moyenne, part négative et taux de réponse ;

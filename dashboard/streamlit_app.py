@@ -95,6 +95,12 @@ def style_app() -> None:
 
 def db_url() -> str | None:
     url = os.getenv("DATABASE_URL")
+    if not url:
+        try:
+            url = st.secrets.get("DATABASE_URL")
+        except Exception:
+            # En local, Streamlit peut ne pas avoir de fichier secrets.toml.
+            url = None
     return url if url and "XXXXXXXX" not in url and "MOT_DE_PASSE" not in url else None
 
 
