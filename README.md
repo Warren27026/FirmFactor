@@ -286,6 +286,14 @@ Dans les deux cas, ouvre **http://localhost:8000/docs** : tu verras la documenta
 | `GET /commerces/{id}/indicateurs` | Indicateurs d'un commerce | 🔜 prévu |
 | `GET /commerces/{id}/avis` | Avis analysés d'un commerce | 🔜 prévu |
 
+### Dashboard Streamlit en ligne
+
+Le dashboard de suivi de la réputation est disponible ici :
+
+**[Ouvrir le dashboard FirmFactor](https://firmfactor-bc5lotahwtu8ag4c3gu9dc.streamlit.app/)**
+
+Le dashboard se connecte à Supabase via un secret Streamlit configuré sur la plateforme. Aucun identifiant de connexion ne doit être ajouté au dépôt.
+
 ### Application Android
 
 1. Ouvre le dossier `android/` dans **Android Studio**.
