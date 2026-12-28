@@ -323,16 +323,25 @@ def save_progress(
     os.replace(temporary, path)
 
 
+class LoginRequired(ValueError):
+    """Trustpilot a redirigé la recherche vers la connexion."""
+
+
 def fetch_html(
     url: str, base_url: str, page: int, chrome_binary: Path | None,
     profile_dir: Path | None = None, require_reviews: bool = True,
+    *, driver=None,
 ) -> str:
-    driver = create_driver(chrome_binary, profile_dir)
+    owns_driver = driver is None
+    if owns_driver:
+        driver = create_driver(chrome_binary, profile_dir)
     try:
         driver.get(url)
         time.sleep(random.uniform(4.5, 6.5))
         final = urlparse(driver.current_url)
         base = urlparse(base_url)
+        if final.hostname == base.hostname and final.path.rstrip("/") == "/users/connect":
+            raise LoginRequired(f"Connexion Trustpilot requise à la page {page} de {base.path}")
         if final.hostname != base.hostname or final.path.rstrip("/") != base.path.rstrip("/"):
             raise ValueError(f"Redirection inattendue : {driver.current_url}")
         if page > 1 and parse_qs(final.query).get("page") != [str(page)]:
@@ -348,10 +357,11 @@ def fetch_html(
             raise ValueError("Aucun avis sur la page chargée")
         return html
     finally:
-        try:
-            driver.quit()
-        except WebDriverException:
-            LOG.warning("Chrome n'a pas répondu pendant sa fermeture")
+        if owns_driver:
+            try:
+                driver.quit()
+            except WebDriverException:
+                LOG.warning("Chrome n'a pas répondu pendant sa fermeture")
 
 
 def _count(frame: pd.DataFrame, domain: str) -> int:

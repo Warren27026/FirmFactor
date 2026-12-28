@@ -219,7 +219,7 @@ def _anonymiser_reponse(s):
     s = "\n".join(lignes_s)
 
     # 2) Signature : dernière phrase de la dernière ligne non vide
-    lignes = [l for l in s.split("\n") if l.strip()]
+    lignes = [ligne for ligne in s.split("\n") if ligne.strip()]
     if lignes:
         phrases = re.split(r"(?<=[.!?…])[ ]+", lignes[-1].strip())
         phrases[-1] = _signature(phrases[-1])
