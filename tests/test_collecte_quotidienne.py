@@ -62,6 +62,20 @@ def test_login_redirect_keeps_checkpoint_and_browser_open(monkeypatch):
     assert cursor.execute.call_count == 1
 
 
+def test_timeout_retries_the_same_page_with_a_limit(monkeypatch):
+    fetch = MagicMock(side_effect=[daily.TimeoutException(), "page chargée"])
+    monkeypatch.setattr(daily, "fetch_html", fetch)
+    monkeypatch.setattr(daily.time, "sleep", lambda _: None)
+    assert daily.fetch_page("url", "base", 11, None, None) == "page chargée"
+    assert fetch.call_args_list[0] == fetch.call_args_list[1]
+
+    fetch.reset_mock()
+    fetch.side_effect = daily.TimeoutException()
+    with pytest.raises(daily.TimeoutException):
+        daily.fetch_page("url", "base", 11, None, None)
+    assert fetch.call_count == 3
+
+
 def test_cutoff_recovers_outage_with_overlap_and_six_month_bound():
     assert cutoff_for(datetime(2026, 11, 9, tzinfo=timezone.utc), date(2026, 11, 18)) == date(2026, 11, 8)
     assert cutoff_for(None, date(2026, 11, 18)) == date(2026, 5, 18)

@@ -20,6 +20,7 @@ from pathlib import Path
 import psycopg
 from bs4 import BeautifulSoup
 from dotenv import load_dotenv
+from selenium.common.exceptions import TimeoutException
 
 from scripts.download_html import create_driver
 from scripts.scrape_trustpilot_massif import (
@@ -114,6 +115,18 @@ def store_page(conn, company_id: int, reviews: list[dict]) -> int:
             return cur.rowcount
 
 
+def fetch_page(url: str, base: str, page: int, chrome_binary: Path | None, driver) -> str:
+    """Rejoue uniquement la lecture d'une page en cas de délai Selenium dépassé."""
+    for attempt in range(1, 4):
+        try:
+            return fetch_html(url, base, page, chrome_binary, require_reviews=False, driver=driver)
+        except TimeoutException:
+            if attempt == 3:
+                raise
+            LOG.warning("Délai dépassé pour %s, nouvelle tentative (%s/3)", url, attempt + 1)
+            time.sleep(5 * attempt)
+
+
 def collect_company(conn, domain: str, searches: list, today: date,
                     max_pages: int, chrome_binary: Path | None, *, driver=None) -> tuple[int, int]:
     with conn.cursor() as cur:
@@ -133,7 +146,7 @@ def collect_company(conn, domain: str, searches: list, today: date,
             if datetime.now(timezone.utc).date() != today:
                 raise RuntimeError("Jour UTC changé pendant la recherche ; relancer")
             url = six_month_url(target["url_trustpilot"], page, star)
-            html = fetch_html(url, base, page, chrome_binary, require_reviews=False, driver=driver)
+            html = fetch_page(url, base, page, chrome_binary, driver)
             reviews, total_pages, total_count, per_page = parse_six_month_page(
                 BeautifulSoup(html, "html.parser"), url, page,
             )
