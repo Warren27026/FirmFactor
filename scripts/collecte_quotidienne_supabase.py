@@ -13,6 +13,7 @@ import os
 import re
 import time
 from collections import defaultdict
+from contextlib import nullcontext
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
@@ -20,6 +21,7 @@ import psycopg
 from bs4 import BeautifulSoup
 from dotenv import load_dotenv
 
+from scripts.download_html import create_driver
 from scripts.scrape_trustpilot_massif import (
     ROOT, fetch_html, parse_six_month_page, read_targets, six_month_searches,
     six_month_start, six_month_url,
@@ -53,6 +55,18 @@ def partition(searches: list, shard: int, shards: int) -> list:
     return buckets[shard]
 
 
+def select_assignments(searches: list, shard: int | None, shards: int,
+                       domains: list[str] | None) -> list:
+    """Un rattrapage doit inclure toutes les notes de chaque domaine demandé."""
+    if domains is None:
+        return partition(searches, shard, shards)
+    groups = dict(partition(searches, 0, 1))
+    missing = set(domains) - groups.keys()
+    if missing:
+        raise ValueError(f"Domaines inconnus : {', '.join(sorted(missing))}")
+    return [(domain, groups[domain]) for domain in dict.fromkeys(domains)]
+
+
 def cutoff_for(last_collection: datetime | None, today: date) -> date:
     earliest = six_month_start(today)
     if last_collection is None:
@@ -77,29 +91,31 @@ def reviews_since(reviews: list[dict], cutoff: date, today: date) -> tuple[list[
 
 def store_page(conn, company_id: int, reviews: list[dict]) -> int:
     """Insère une page avec contrôle anti-doublon dans une transaction courte."""
-    inserted = 0
+    if not reviews:
+        return 0
+    rows = [
+        (company_id, *(item[field] for field in FIELDS), company_id, item["id_externe"])
+        for item in reviews
+    ]
     with conn.transaction():
         with conn.cursor() as cur:
-            for item in reviews:
-                cur.execute(
-                    """INSERT INTO public.avis
-                       (entreprise_id, id_externe, note, titre, texte, date_publication,
-                        date_experience, verifie, reponse_texte, reponse_date, auteur_nb_avis)
-                       SELECT %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s
-                       WHERE NOT EXISTS (
-                           SELECT 1 FROM public.avis
-                           WHERE entreprise_id = %s AND id_externe = %s
-                       )
-                       ON CONFLICT DO NOTHING RETURNING id""",
-                    (company_id, *(item[field] for field in FIELDS),
-                     company_id, item["id_externe"]),
-                )
-                inserted += cur.fetchone() is not None
-    return inserted
+            cur.executemany(
+                """INSERT INTO public.avis
+                   (entreprise_id, id_externe, note, titre, texte, date_publication,
+                    date_experience, verifie, reponse_texte, reponse_date, auteur_nb_avis)
+                   SELECT %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s
+                   WHERE NOT EXISTS (
+                       SELECT 1 FROM public.avis
+                       WHERE entreprise_id = %s AND id_externe = %s
+                   )
+                   ON CONFLICT DO NOTHING""",
+                rows,
+            )
+            return cur.rowcount
 
 
 def collect_company(conn, domain: str, searches: list, today: date,
-                    max_pages: int, chrome_binary: Path | None) -> tuple[int, int]:
+                    max_pages: int, chrome_binary: Path | None, *, driver=None) -> tuple[int, int]:
     with conn.cursor() as cur:
         cur.execute(
             "SELECT id, derniere_collecte FROM public.entreprises WHERE domaine = %s",
@@ -117,14 +133,15 @@ def collect_company(conn, domain: str, searches: list, today: date,
             if datetime.now(timezone.utc).date() != today:
                 raise RuntimeError("Jour UTC changé pendant la recherche ; relancer")
             url = six_month_url(target["url_trustpilot"], page, star)
-            html = fetch_html(url, base, page, chrome_binary, None, require_reviews=False)
+            html = fetch_html(url, base, page, chrome_binary, require_reviews=False, driver=driver)
             reviews, total_pages, total_count, per_page = parse_six_month_page(
                 BeautifulSoup(html, "html.parser"), url, page,
             )
             selected, reached_cutoff = reviews_since(reviews, cutoff, today)
-            inserted += store_page(conn, company_id, selected)
+            added = store_page(conn, company_id, selected)
+            inserted += added
             pages += 1
-            LOG.info("%s note %s page %s : %s nouveaux avis", domain, star or "toutes", page, inserted)
+            LOG.info("%s note %s page %s : %s nouveaux avis", domain, star or "toutes", page, added)
             if reached_cutoff:
                 break
             if page >= total_pages:
@@ -135,7 +152,10 @@ def collect_company(conn, domain: str, searches: list, today: date,
                 break
             if page == max_pages:
                 raise RuntimeError(f"Limite de {max_pages} pages atteinte pour {domain}, note {star}")
-            time.sleep(3)
+            # fetch_html temporise déjà chaque navigation. Laisser aussi Chrome se fermer
+            # entre deux lancements quand le profil local n'est pas réutilisé.
+            if driver is None:
+                time.sleep(3)
     # Le point de reprise avance seulement si chaque recherche a été entièrement parcourue.
     with conn.transaction():
         with conn.cursor() as cur:
@@ -150,14 +170,20 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--csv", type=Path, default=ROOT / "scraping/cibles_6mois.csv")
     parser.add_argument("--shards", type=int, default=2)
-    parser.add_argument("--shard", type=int, required=True)
+    selection = parser.add_mutually_exclusive_group(required=True)
+    selection.add_argument("--shard", type=int)
+    selection.add_argument("--domaine", action="append", help="Domaine à reprendre, option répétable")
     parser.add_argument("--max-pages", type=int, default=100)
     parser.add_argument("--chrome-binary", type=Path)
+    parser.add_argument("--profile-dir", type=Path, help="Profil Chrome local connecté à Trustpilot")
     args = parser.parse_args()
     if args.max_pages < 1:
         parser.error("--max-pages doit être positif")
     searches = six_month_searches(read_targets(args.csv), True, (1, 2, 3, 4, 5))
-    assignments = partition(searches, args.shard, args.shards)
+    try:
+        assignments = select_assignments(searches, args.shard, args.shards, args.domaine)
+    except ValueError as exc:
+        parser.error(str(exc))
     load_dotenv(ROOT / ".env")
     database_url = os.getenv("DATABASE_URL")
     if not database_url or "XXXXXXXX" in database_url:
@@ -168,17 +194,22 @@ def main() -> int:
     with psycopg.connect(database_url, connect_timeout=20, autocommit=True) as conn:
         for domain, group in assignments:
             try:
-                count, page_count = collect_company(
-                    conn, domain, group, today, args.max_pages, args.chrome_binary,
-                )
+                # Un profil local ne peut être ouvert que par un seul Chrome à la fois.
+                browser = (create_driver(args.chrome_binary, args.profile_dir)
+                           if args.profile_dir else nullcontext())
+                with browser as driver:
+                    count, page_count = collect_company(
+                        conn, domain, group, today, args.max_pages, args.chrome_binary, driver=driver,
+                    )
                 inserted += count
                 pages += page_count
             except Exception:
                 conn.rollback()
                 failures += 1
                 LOG.exception("Collecte incomplète pour %s", domain)
-    LOG.info("Partition %s/%s : %s entreprises, %s pages, %s nouveaux avis, %s échecs",
-             args.shard + 1, args.shards, len(assignments), pages, inserted, failures)
+    label = "Reprise ciblée" if args.domaine else f"Partition {args.shard + 1}/{args.shards}"
+    LOG.info("%s : %s entreprises, %s pages et %s nouveaux avis hors échecs, %s échecs",
+             label, len(assignments), pages, inserted, failures)
     return 1 if failures else 0
 
 

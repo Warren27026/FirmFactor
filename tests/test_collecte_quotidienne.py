@@ -1,8 +1,12 @@
 from datetime import date, datetime, timezone
+from unittest.mock import MagicMock
 
 import pytest
 
-from scripts.collecte_quotidienne_supabase import cutoff_for, partition, reviews_since
+from scripts import collecte_quotidienne_supabase as daily
+from scripts.collecte_quotidienne_supabase import (
+    cutoff_for, partition, reviews_since, select_assignments,
+)
 
 
 def test_partition_keeps_each_company_in_one_job():
@@ -14,10 +18,48 @@ def test_partition_keeps_each_company_in_one_job():
     ]
     first = partition(searches, 0, 2)
     second = partition(searches, 1, 2)
+    assert select_assignments(searches, 0, 2, None) == first
+    assert select_assignments(searches, 1, 2, None) == second
     assert {domain for domain, _ in first}.isdisjoint(
         {domain for domain, _ in second}
     )
     assert sum(len(group) for _, group in first + second) == len(searches)
+
+
+def test_targeted_selection_keeps_all_ratings_in_requested_domain_order():
+    a_one = ({"domaine": "a.example__s1"}, 1)
+    a_five = ({"domaine": "a.example__s5"}, 5)
+    b = ({"domaine": "b.example"}, None)
+    searches = [a_one, b, ({"domaine": "c.example"}, None), a_five]
+
+    selected = select_assignments(searches, None, 2, ["b.example", "a.example", "b.example"])
+
+    assert selected == [("b.example", [b]), ("a.example", [a_one, a_five])]
+
+
+def test_targeted_selection_rejects_an_unknown_domain():
+    searches = [({"domaine": "a.example"}, None)]
+    with pytest.raises(ValueError):
+        select_assignments(searches, None, 2, ["a.example", "unknown.example"])
+
+
+def test_login_redirect_keeps_checkpoint_and_browser_open(monkeypatch):
+    monkeypatch.setattr("scripts.scrape_trustpilot_massif.time.sleep", lambda _: None)
+    browser = MagicMock()
+    browser.current_url = "https://fr.trustpilot.com/users/connect?redirect=review"
+    conn = MagicMock()
+    cursor = conn.cursor.return_value.__enter__.return_value
+    cursor.fetchone.return_value = (1, None)
+    target = {"url_trustpilot": "https://fr.trustpilot.com/review/a.example"}
+    with pytest.raises(ValueError, match="Connexion Trustpilot requise"):
+        daily.collect_company(
+            conn, "a.example", [(target, 1)], datetime.now(timezone.utc).date(),
+            100, None, driver=browser,
+        )
+    browser.get.assert_called_once()
+    browser.quit.assert_not_called()
+    conn.transaction.assert_not_called()
+    assert cursor.execute.call_count == 1
 
 
 def test_cutoff_recovers_outage_with_overlap_and_six_month_bound():

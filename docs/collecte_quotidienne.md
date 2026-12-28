@@ -30,3 +30,13 @@ python -m scripts.collecte_quotidienne_supabase --shard 1 --shards 2
 ```
 
 Les deux commandes couvrent toutes les entreprises. Une seule commande avec `--shard 0 --shards 1` couvre aussi tout le plan.
+
+## Reprise après une demande de connexion
+
+Quand Trustpilot demande une connexion avant la date de reprise, les pages déjà lues restent en base. La date de l’entreprise reste inchangée. Après le passage du lot concerné, reprendre localement les domaines en échec avec le profil Chrome dédié à Trustpilot. Fermer au préalable la fenêtre qui utilise ce profil.
+
+```powershell
+python -m scripts.collecte_quotidienne_supabase --domaine blablacar.com --profile-dir data/chrome_trustpilot_profile
+```
+
+Répéter `--domaine` pour plusieurs entreprises en utilisant leurs domaines sans suffixe de note. La commande reprend depuis la première page et vérifie toutes les notes prévues par le CSV. Le profil reste sur la machine. Une fois la reprise terminée, la collecte planifiée utilise la nouvelle date et conserve un jour de recouvrement.
