@@ -51,7 +51,7 @@ def test_login_redirect_keeps_checkpoint_and_browser_open(monkeypatch):
     cursor = conn.cursor.return_value.__enter__.return_value
     cursor.fetchone.return_value = (1, None)
     target = {"url_trustpilot": "https://fr.trustpilot.com/review/a.example"}
-    with pytest.raises(ValueError, match="Connexion Trustpilot requise"):
+    with pytest.raises(RuntimeError, match="Connexion Trustpilot requise"):
         daily.collect_company(
             conn, "a.example", [(target, 1)], datetime.now(timezone.utc).date(),
             100, None, driver=browser,
@@ -60,6 +60,28 @@ def test_login_redirect_keeps_checkpoint_and_browser_open(monkeypatch):
     browser.quit.assert_not_called()
     conn.transaction.assert_not_called()
     assert cursor.execute.call_count == 1
+
+
+@pytest.mark.parametrize("blocked", [daily.LoginRequired("connexion"), "<html></html>"])
+def test_blocked_search_still_collects_other_ratings_without_advancing(monkeypatch, blocked):
+    fetch = MagicMock(side_effect=[blocked, "<html></html>"])
+    monkeypatch.setattr(daily, "fetch_page", fetch)
+    parse = MagicMock(side_effect=[([], 1, 21, 20), ([], 1, 0, 20)])
+    if isinstance(blocked, daily.LoginRequired):
+        parse.side_effect = [([], 1, 0, 20)]
+    monkeypatch.setattr(daily, "parse_six_month_page", parse)
+    conn = MagicMock()
+    cursor = conn.cursor.return_value.__enter__.return_value
+    cursor.fetchone.return_value = (1, None)
+    target = {"url_trustpilot": "https://fr.trustpilot.com/review/a.example"}
+    with pytest.raises(RuntimeError, match="recherches incomplètes : note 1"):
+        daily.collect_company(
+            conn, "a.example", [(target, 1), (target, 2)],
+            datetime.now(timezone.utc).date(), 100, None,
+        )
+    assert fetch.call_count == 2
+    assert "stars=2" in fetch.call_args.args[0]
+    conn.transaction.assert_not_called()
 
 
 def test_timeout_retries_the_same_page_with_a_limit(monkeypatch):

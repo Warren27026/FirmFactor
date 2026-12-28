@@ -323,6 +323,10 @@ def save_progress(
     os.replace(temporary, path)
 
 
+class LoginRequired(ValueError):
+    """Trustpilot a redirigé la recherche vers la connexion."""
+
+
 def fetch_html(
     url: str, base_url: str, page: int, chrome_binary: Path | None,
     profile_dir: Path | None = None, require_reviews: bool = True,
@@ -337,7 +341,7 @@ def fetch_html(
         final = urlparse(driver.current_url)
         base = urlparse(base_url)
         if final.hostname == base.hostname and final.path.rstrip("/") == "/users/connect":
-            raise ValueError(f"Connexion Trustpilot requise à la page {page} de {base.path}")
+            raise LoginRequired(f"Connexion Trustpilot requise à la page {page} de {base.path}")
         if final.hostname != base.hostname or final.path.rstrip("/") != base.path.rstrip("/"):
             raise ValueError(f"Redirection inattendue : {driver.current_url}")
         if page > 1 and parse_qs(final.query).get("page") != [str(page)]:

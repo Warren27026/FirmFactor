@@ -24,7 +24,7 @@ from selenium.common.exceptions import TimeoutException
 
 from scripts.download_html import create_driver
 from scripts.scrape_trustpilot_massif import (
-    ROOT, fetch_html, parse_six_month_page, read_targets, six_month_searches,
+    ROOT, LoginRequired, fetch_html, parse_six_month_page, read_targets, six_month_searches,
     six_month_start, six_month_url,
 )
 
@@ -140,13 +140,18 @@ def collect_company(conn, domain: str, searches: list, today: date,
     company_id, last_collection = company
     cutoff = cutoff_for(last_collection, today)
     inserted = pages = 0
+    incomplete = []
     for target, star in searches:
         base = six_month_url(target["url_trustpilot"], star=star)
         for page in range(1, max_pages + 1):
             if datetime.now(timezone.utc).date() != today:
                 raise RuntimeError("Jour UTC changé pendant la recherche ; relancer")
             url = six_month_url(target["url_trustpilot"], page, star)
-            html = fetch_page(url, base, page, chrome_binary, driver)
+            try:
+                html = fetch_page(url, base, page, chrome_binary, driver)
+            except LoginRequired as exc:
+                incomplete.append(f"note {star or 'toutes'} : {exc}")
+                break
             reviews, total_pages, total_count, per_page = parse_six_month_page(
                 BeautifulSoup(html, "html.parser"), url, page,
             )
@@ -159,8 +164,8 @@ def collect_company(conn, domain: str, searches: list, today: date,
                 break
             if page >= total_pages:
                 if total_count > total_pages * per_page:
-                    raise RuntimeError(
-                        f"Pagination Trustpilot limitée avant la borne de reprise : {domain}, note {star}"
+                    incomplete.append(
+                        f"note {star or 'toutes'} : plafond de {total_pages} pages avant le {cutoff}"
                     )
                 break
             if page == max_pages:
@@ -169,7 +174,10 @@ def collect_company(conn, domain: str, searches: list, today: date,
             # entre deux lancements quand le profil local n'est pas réutilisé.
             if driver is None:
                 time.sleep(3)
-    # Le point de reprise avance seulement si chaque recherche a été entièrement parcourue.
+    # Une note bloquée ne doit ni priver les autres de collecte, ni valider la période.
+    if incomplete:
+        raise RuntimeError(f"{domain} : {inserted} avis ajoutés, recherches incomplètes : "
+                           + " / ".join(incomplete))
     with conn.transaction():
         with conn.cursor() as cur:
             cur.execute(
